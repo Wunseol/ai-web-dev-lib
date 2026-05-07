@@ -8,6 +8,8 @@
 
 GitHub Desktop是GitHub官方推出的Git图形化客户端，让用户无需命令行即可完成Git操作，适合不熟悉命令行的开发者快速上手版本控制。
 
+> **详细实战操作请参考**: [GitHub Desktop实战](../Github项目管理/02-GitHub%20Desktop实战.md)
+
 ---
 
 ## 一、是什么？
