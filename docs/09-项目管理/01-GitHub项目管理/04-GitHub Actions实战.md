@@ -1,9 +1,13 @@
 # GitHub Actions实战
 
-> **GitHub Actions实战**: GitHub Actions配置、工作流编写和AI项目CI/CD
+> **GitHub Actions实战**：GitHub Actions配置、工作流编写和AI项目CI/CD
 
-> **文档版本**: v1.0
-> **更新时间**: 2026-05-05
+> **文档版本**：v1.1
+> **更新时间**：2026-05-07
+
+> **相关文档**：
+> - GitHub官网设置详见：[GitHub实战指南](./01-GitHub实战指南.md)
+> - GitHub项目协作详见：[GitHub项目协作](./05-GitHub项目协作.md)
 
 ---
 

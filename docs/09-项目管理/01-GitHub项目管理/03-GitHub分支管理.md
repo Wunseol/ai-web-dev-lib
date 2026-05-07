@@ -1,12 +1,16 @@
-# 分支管理策略
+# GitHub分支管理
 
-> **分支管理策略**：团队协作开发的规范保障
+> **GitHub分支管理**：基于GitHub的分支策略与协作规范
 
-> **文档版本**：v1.0
-> **更新时间**：2026-04-29
-> **官方文档**：[Git Flow](https://nvie.com/posts/a-successful-git-branching-model/)
+> **文档版本**：v1.1
+> **更新时间**：2026-05-07
+> **官方文档**：[GitHub Flow](https://docs.github.com/get-started/quickstart/github-flow) · [Git Flow](https://nvie.com/posts/a-successful-git-branching-model/)
 
-分支管理策略是团队协作开发中管理代码分支的规范和方法，确保开发流程清晰、高效。
+GitHub分支管理是团队在GitHub平台上进行协作开发的核心规范，涵盖分支策略选择、命名规范、保护规则和合并流程。
+
+> **相关文档**：
+> - GitHub官网设置详见：[GitHub实战指南](./01-GitHub实战指南.md)
+> - GitHub项目协作详见：[GitHub项目协作](./05-GitHub项目协作.md)
 
 ---
 
