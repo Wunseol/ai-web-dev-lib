@@ -158,14 +158,14 @@ code --version
 
 ### 2. 基础文件操作
 
-| 操作 | 快捷键 |
-|------|--------|
-| 新建文件 | `Ctrl+N` |
-| 打开文件夹 | `Ctrl+K` 然后 `Ctrl+O` |
-| 保存 | `Ctrl+S` |
-| 快速打开文件 | `Ctrl+P`（输入文件名即可模糊搜索） |
-| 切换标签 | `Ctrl+Tab` |
-| 分屏显示 | `Ctrl+\` 或 右键文件 → 向右拆分 |
+| 操作     | 快捷键                    |
+| ------ | ---------------------- |
+| 新建文件   | `Ctrl+N`               |
+| 打开文件夹  | `Ctrl+K` 然后 `Ctrl+O`   |
+| 保存     | `Ctrl+S`               |
+| 快速打开文件 | `Ctrl+P`（输入文件名即可模糊搜索）  |
+| 切换标签   | `Ctrl+Tab`             |
+| 分屏显示   | `Ctrl+\` 或 右键文件 → 向右拆分 |
 
 ---
 
@@ -175,36 +175,36 @@ code --version
 
 ### 通用必装
 
-| 插件 | 说明 |
-|------|------|
-| Chinese (Simplified) Language Pack | 官方中文汉化包 |
-| Code Runner | 支持一键运行多种语言的代码片段 |
-| Material Icon Theme | 美化文件图标，便于识别文件类型 |
-| Prettier - Code formatter | 业界标准的代码格式化工具 |
-| Error Lens | 将错误信息直接显示在代码行下方 |
-| GitLens | 增强 Git 显示 |
+| 插件                                 | 说明              |
+| ---------------------------------- | --------------- |
+| Chinese (Simplified) Language Pack | 官方中文汉化包         |
+| Code Runner                        | 支持一键运行多种语言的代码片段 |
+| Material Icon Theme                | 美化文件图标，便于识别文件类型 |
+| Prettier - Code formatter          | 业界标准的代码格式化工具    |
+| Error Lens                         | 将错误信息直接显示在代码行下方 |
+| GitLens                            | 增强 Git 显示       |
 
 ### Python 开发
 
-| 插件 | 说明 |
-|------|------|
-| Python | 微软官方Python插件 |
-| Pylance | 智能提示、类型检查 |
+| 插件      | 说明           |
+| ------- | ------------ |
+| Python  | 微软官方Python插件 |
+| Pylance | 智能提示、类型检查    |
 
 ### Web 前端开发
 
-| 插件 | 说明 |
-|------|------|
-| HTML CSS Support | HTML/CSS支持 |
-| JavaScript and TypeScript Nightly | JS/TS支持 |
-| Live Server | 启动本地热更新服务器 |
-| Auto Rename Tag | 自动同步修改标签 |
+| 插件                                | 说明         |
+| --------------------------------- | ---------- |
+| HTML CSS Support                  | HTML/CSS支持 |
+| JavaScript and TypeScript Nightly | JS/TS支持    |
+| Live Server                       | 启动本地热更新服务器 |
+| Auto Rename Tag                   | 自动同步修改标签   |
 
 ### 笔记与文档
 
-| 插件 | 说明 |
-|------|------|
-| Markdown All in One | Markdown支持 |
+| 插件                        | 说明           |
+| ------------------------- | ------------ |
+| Markdown All in One       | Markdown支持   |
 | Markdown Preview Enhanced | Markdown预览增强 |
 
 ### 避坑建议
@@ -219,10 +219,10 @@ code --version
 
 VS Code 自带集成终端，无需频繁切换窗口。
 
-| 操作 | 快捷键 |
-|------|--------|
+| 操作      | 快捷键                   |
+| ------- | --------------------- |
 | 打开/关闭终端 | `Ctrl+`` (数字1左边的波浪号键) |
-| 新建终端 | `Ctrl+Shift+`` |
+| 新建终端    | `Ctrl+Shift+``        |
 
 **切换 Shell**：点击终端面板右侧的下拉箭头，可切换 PowerShell、CMD、Git Bash 或 WSL。
 
@@ -265,13 +265,13 @@ git push origin main
 
 ## 十、常见问题排查
 
-| 问题现象 | 解决方案 |
-|----------|----------|
+| 问题现象                          | 解决方案                                                |
+| ----------------------------- | --------------------------------------------------- |
 | Windows 终端提示 'code' 不是内部或外部命令 | 重装 VS Code，务必在安装步骤勾选 **"添加到 PATH"**；或手动将安装目录加入环境变量。 |
-| macOS 提示"无法打开，因为来自身份不明的开发者" | 在应用程序图标上右键 → 打开 → 点击弹窗中的"打开"按钮即可。 |
-| 插件安装失败 / 加载缓慢 | 检查网络连接，或尝试开启代理；也可去插件市场手动下载 `.vsix` 文件进行本地安装。 |
-| Python 无法运行 / 找不到解释器 | 确认系统已安装 Python 并配置了 PATH；在 VS Code 底部状态栏重新选择解释器路径。 |
-| 代码格式化不生效 | 确认已安装 Prettier 或 Black 插件；右键选择"使用...格式化文档"并设为默认。 |
+| macOS 提示"无法打开，因为来自身份不明的开发者"   | 在应用程序图标上右键 → 打开 → 点击弹窗中的"打开"按钮即可。                   |
+| 插件安装失败 / 加载缓慢                 | 检查网络连接，或尝试开启代理；也可去插件市场手动下载 `.vsix` 文件进行本地安装。        |
+| Python 无法运行 / 找不到解释器          | 确认系统已安装 Python 并配置了 PATH；在 VS Code 底部状态栏重新选择解释器路径。  |
+| 代码格式化不生效                      | 确认已安装 Prettier 或 Black 插件；右键选择"使用...格式化文档"并设为默认。    |
 
 ---
 
@@ -279,15 +279,15 @@ git push origin main
 
 ### 1. 快捷键大全（高频）
 
-| 操作 | 快捷键 |
-|------|--------|
-| 格式化代码 | `Shift+Alt+F` |
-| 全局搜索 | `Ctrl+Shift+F` |
-| 命令面板 | `Ctrl+Shift+P`（万能入口，可执行几乎所有操作） |
-| 删除整行 | `Ctrl+Shift+K` |
-| 移动行 | `Alt+↑` / `Alt+↓` |
-| 多光标选中 | `Alt + 鼠标左键点击` 或 `Ctrl+Alt+↓` |
-| 快速注释 | `Ctrl+/` |
+| 操作    | 快捷键                            |
+| ----- | ------------------------------ |
+| 格式化代码 | `Shift+Alt+F`                  |
+| 全局搜索  | `Ctrl+Shift+F`                 |
+| 命令面板  | `Ctrl+Shift+P`（万能入口，可执行几乎所有操作） |
+| 删除整行  | `Ctrl+Shift+K`                 |
+| 移动行   | `Alt+↑` / `Alt+↓`              |
+| 多光标选中 | `Alt + 鼠标左键点击` 或 `Ctrl+Alt+↓`  |
+| 快速注释  | `Ctrl+/`                       |
 
 ### 2. 自定义设置 (settings.json)
 

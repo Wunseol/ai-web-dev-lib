@@ -18,13 +18,13 @@ Cherry Studio是一款开源的跨平台AI客户端应用，支持OpenAI、Claud
 
 ### 1.2 核心特点
 
-| 特点 | 说明 |
-|------|------|
-| 跨平台 | 支持Windows、macOS、Linux |
+| 特点    | 说明                           |
+| ----- | ---------------------------- |
+| 跨平台   | 支持Windows、macOS、Linux        |
 | 多模型支持 | OpenAI、Claude、Gemini、Ollama等 |
-| 开源免费 | 完全开源，免费使用 |
-| 界面美观 | 现代化UI设计 |
-| 功能丰富 | 对话管理、知识库、插件等 |
+| 开源免费  | 完全开源，免费使用                    |
+| 界面美观  | 现代化UI设计                      |
+| 功能丰富  | 对话管理、知识库、插件等                 |
 
 ### 1.3 适用场景
 
@@ -42,6 +42,7 @@ Cherry Studio是一款开源的跨平台AI客户端应用，支持OpenAI、Claud
 **官网下载**：https://www.cherry-ai.com/
 
 **支持平台**：
+
 - Windows
 - macOS（Intel / Apple Silicon）
 - Linux
@@ -49,22 +50,26 @@ Cherry Studio是一款开源的跨平台AI客户端应用，支持OpenAI、Claud
 ### 2.2 安装步骤
 
 **Windows**：
+
 1. 下载.exe安装包
 2. 双击安装
 3. 启动应用
 
 **macOS**：
+
 1. 下载.dmg文件
 2. 拖入应用程序
 3. 启动应用
 
 **Linux**：
+
 1. 下载AppImage或deb包
 2. 安装或直接运行
 
 ### 2.3 首次配置
 
 首次启动后：
+
 1. 选择模型服务商
 2. 输入API密钥
 3. 开始使用
@@ -75,41 +80,41 @@ Cherry Studio是一款开源的跨平台AI客户端应用，支持OpenAI、Claud
 
 ### 3.1 多模型支持
 
-| 模型服务商 | 说明 |
-|------------|------|
-| OpenAI | GPT-4、GPT-4o等 |
-| Anthropic | Claude系列 |
-| Google | Gemini系列 |
-| Ollama | 本地模型 |
-| DeepSeek | DeepSeek系列 |
-| 通义千问 | 阿里云大模型 |
-| 其他 | 支持自定义API |
+| 模型服务商     | 说明            |
+| --------- | ------------- |
+| OpenAI    | GPT-4、GPT-4o等 |
+| Anthropic | Claude系列      |
+| Google    | Gemini系列      |
+| Ollama    | 本地模型          |
+| DeepSeek  | DeepSeek系列    |
+| 通义千问      | 阿里云大模型        |
+| 其他        | 支持自定义API      |
 
 ### 3.2 对话管理
 
-| 功能 | 说明 |
-|------|------|
-| 多会话 | 管理多个对话 |
-| 会话分组 | 按主题分组 |
+| 功能   | 说明     |
+| ---- | ------ |
+| 多会话  | 管理多个对话 |
+| 会话分组 | 按主题分组  |
 | 历史记录 | 查看历史对话 |
 | 导出对话 | 导出对话内容 |
 
 ### 3.3 知识库功能
 
-| 功能 | 说明 |
-|------|------|
-| 文档上传 | 上传PDF、TXT等文档 |
-| 知识库管理 | 管理多个知识库 |
-| RAG问答 | 基于知识库回答 |
+| 功能    | 说明           |
+| ----- | ------------ |
+| 文档上传  | 上传PDF、TXT等文档 |
+| 知识库管理 | 管理多个知识库      |
+| RAG问答 | 基于知识库回答      |
 
 ### 3.4 其他功能
 
-| 功能 | 说明 |
-|------|------|
+| 功能         | 说明           |
+| ---------- | ------------ |
 | Markdown渲染 | 支持Markdown格式 |
-| 代码高亮 | 代码语法高亮 |
-| 图片生成 | 支持AI绘图 |
-| 语音输入 | 语音转文字 |
+| 代码高亮       | 代码语法高亮       |
+| 图片生成       | 支持AI绘图       |
+| 语音输入       | 语音转文字        |
 
 ---
 
@@ -118,6 +123,7 @@ Cherry Studio是一款开源的跨平台AI客户端应用，支持OpenAI、Claud
 ### 4.1 添加模型服务商
 
 **步骤**：
+
 1. 打开设置
 2. 选择"模型服务商"
 3. 点击"添加"
@@ -128,6 +134,7 @@ Cherry Studio是一款开源的跨平台AI客户端应用，支持OpenAI、Claud
 ### 4.2 配置Ollama
 
 **步骤**：
+
 1. 确保Ollama已安装并运行
 2. 在Cherry Studio中添加Ollama服务商
 3. 设置Ollama地址（默认http://localhost:11434）
@@ -136,6 +143,7 @@ Cherry Studio是一款开源的跨平台AI客户端应用，支持OpenAI、Claud
 ### 4.3 配置自定义API
 
 **步骤**：
+
 1. 选择"自定义"服务商
 2. 输入API地址
 3. 输入API密钥
@@ -144,11 +152,11 @@ Cherry Studio是一款开源的跨平台AI客户端应用，支持OpenAI、Claud
 
 ### 4.4 快捷键
 
-| 快捷键 | 功能 |
-|--------|------|
-| `Ctrl/Cmd + N` | 新建对话 |
+| 快捷键                | 功能   |
+| ------------------ | ---- |
+| `Ctrl/Cmd + N`     | 新建对话 |
 | `Ctrl/Cmd + Enter` | 发送消息 |
-| `Ctrl/Cmd + ,` | 打开设置 |
+| `Ctrl/Cmd + ,`     | 打开设置 |
 
 ---
 
@@ -184,12 +192,12 @@ Cherry Studio是一款开源的跨平台AI客户端应用，支持OpenAI、Claud
 ## 六、与其他工具对比
 
 | 对比项 | Cherry Studio | Open WebUI | Lobe Chat |
-|--------|---------------|------------|-----------|
-| 形态 | 桌面应用 | Web应用 | Web应用 |
-| 部署 | 安装即用 | 需Docker | 需Docker |
-| 多模型 | 支持 | 支持 | 支持 |
-| 知识库 | 支持 | 支持 | 支持 |
-| 开源 | 是 | 是 | 是 |
+| --- | ------------- | ---------- | --------- |
+| 形态  | 桌面应用          | Web应用      | Web应用     |
+| 部署  | 安装即用          | 需Docker    | 需Docker   |
+| 多模型 | 支持            | 支持         | 支持        |
+| 知识库 | 支持            | 支持         | 支持        |
+| 开源  | 是             | 是          | 是         |
 
 ---
 
@@ -198,6 +206,7 @@ Cherry Studio是一款开源的跨平台AI客户端应用，支持OpenAI、Claud
 ### Q1: 无法连接Ollama？
 
 **解决方案**：
+
 ```bash
 # 确保Ollama正在运行
 ollama serve
@@ -209,6 +218,7 @@ ollama serve
 ### Q2: API密钥无效？
 
 **解决方案**：
+
 1. 检查密钥是否正确
 2. 检查是否有余额
 3. 检查网络连接
@@ -216,6 +226,7 @@ ollama serve
 ### Q3: 如何更新版本？
 
 **解决方案**：
+
 1. 下载最新版本安装包
 2. 覆盖安装
 3. 数据会自动保留
@@ -226,11 +237,11 @@ ollama serve
 
 ### 8.1 官方资源
 
-| 资源 | 链接 |
-|------|------|
-| Cherry Studio官网 | https://www.cherry-ai.com/ |
-| GitHub仓库 | https://github.com/kangfenmao/cherry-studio |
-| 文档 | https://www.cherry-ai.com/docs |
+| 资源              | 链接                                          |
+| --------------- | ------------------------------------------- |
+| Cherry Studio官网 | https://www.cherry-ai.com/                  |
+| GitHub仓库        | https://github.com/kangfenmao/cherry-studio |
+| 文档              | https://www.cherry-ai.com/docs              |
 
 ### 8.2 学习路径
 

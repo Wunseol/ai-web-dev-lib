@@ -20,14 +20,14 @@ Ollama是一个开源的本地大模型运行工具，支持在本地机器上�
 
 ### 1.2 核心特点
 
-| 特点 | 说明 |
-|------|------|
-| 简单易用 | 一键下载和运行模型 |
-| 跨平台 | 支持 macOS、Linux、Windows |
-| 开源免费 | 完全开源，免费使用 |
-| 模型丰富 | 支持多种开源大模型 |
-| API支持 | 提供 REST API 接口 |
-| 云模型支持 | 支持调用云端大模型 |
+| 特点    | 说明                     |
+| ----- | ---------------------- |
+| 简单易用  | 一键下载和运行模型              |
+| 跨平台   | 支持 macOS、Linux、Windows |
+| 开源免费  | 完全开源，免费使用              |
+| 模型丰富  | 支持多种开源大模型              |
+| API支持 | 提供 REST API 接口         |
+| 云模型支持 | 支持调用云端大模型              |
 
 ### 1.3 适用场景
 
@@ -42,11 +42,11 @@ Ollama是一个开源的本地大模型运行工具，支持在本地机器上�
 
 ### 2.1 系统要求
 
-| 系统 | 最低要求 | 推荐配置 |
-|------|----------|----------|
-| macOS | Apple Silicon 或 macOS 11+ | 16GB+ 内存 |
-| Linux | 任意发行版 | 16GB+ 内存 |
-| Windows | Windows 10/11 | 16GB+ 内存 |
+| 系统      | 最低要求                      | 推荐配置     |
+| ------- | ------------------------- | -------- |
+| macOS   | Apple Silicon 或 macOS 11+ | 16GB+ 内存 |
+| Linux   | 任意发行版                     | 16GB+ 内存 |
+| Windows | Windows 10/11             | 16GB+ 内存 |
 
 ### 2.2 macOS 安装
 
@@ -157,47 +157,47 @@ ollama show qwen3
 
 ### 4.1 通用模型
 
-| 模型 | 参数量 | 大小 | 说明 |
-|------|--------|------|------|
-| qwen3 | 8B | 5.2GB | 阿里通义千问，中文最强 |
-| qwen3 | 14B | 9GB | 更强中文能力 |
-| qwen3 | 32B | 20GB | 专业级中文能力 |
+| 模型     | 参数量 | 大小    | 说明             |
+| ------ | --- | ----- | -------------- |
+| qwen3  | 8B  | 5.2GB | 阿里通义千问，中文最强    |
+| qwen3  | 14B | 9GB   | 更强中文能力         |
+| qwen3  | 32B | 20GB  | 专业级中文能力        |
 | llama4 | 17B | 6.5GB | Meta最新模型，MoE架构 |
-| gemma3 | 4B | 3.3GB | Google开源模型，多模态 |
-| gemma3 | 12B | 8GB | 更强多模态能力 |
+| gemma3 | 4B  | 3.3GB | Google开源模型，多模态 |
+| gemma3 | 12B | 8GB   | 更强多模态能力        |
 
 ### 4.2 编程模型
 
-| 模型 | 参数量 | 大小 | 说明 |
-|------|--------|------|------|
-| qwen3-coder | 7B | 4.7GB | 阿里编程模型 |
-| deepseek-v3 | 7B | 4.7GB | DeepSeek通用+编程 |
+| 模型          | 参数量 | 大小    | 说明            |
+| ----------- | --- | ----- | ------------- |
+| qwen3-coder | 7B  | 4.7GB | 阿里编程模型        |
+| deepseek-v3 | 7B  | 4.7GB | DeepSeek通用+编程 |
 
 ### 4.3 推理模型
 
-| 模型 | 参数量 | 大小 | 说明 |
-|------|--------|------|------|
-| deepseek-r1 | 7B | 4.7GB | DeepSeek推理模型 |
-| deepseek-r1 | 14B | 9GB | 更强推理能力 |
-| deepseek-r1 | 32B | 20GB | 专业推理能力 |
+| 模型          | 参数量 | 大小    | 说明           |
+| ----------- | --- | ----- | ------------ |
+| deepseek-r1 | 7B  | 4.7GB | DeepSeek推理模型 |
+| deepseek-r1 | 14B | 9GB   | 更强推理能力       |
+| deepseek-r1 | 32B | 20GB  | 专业推理能力       |
 
 ### 4.4 云模型（需联网）
 
-| 模型 | 说明 |
-|------|------|
-| qwen3-coder:480b-cloud | 通义千问云端编程模型 |
-| glm-4.7:cloud | 智谱云端模型 |
-| minimax-m2.1:cloud | MiniMax云端模型 |
+| 模型                     | 说明          |
+| ---------------------- | ----------- |
+| qwen3-coder:480b-cloud | 通义千问云端编程模型  |
+| glm-4.7:cloud          | 智谱云端模型      |
+| minimax-m2.1:cloud     | MiniMax云端模型 |
 
 ### 4.5 模型选择建议
 
-| 场景 | 推荐模型 | 原因 |
-|------|----------|------|
-| 日常对话 | qwen3:8b | 中文友好，体积适中 |
-| 编程辅助 | qwen3-coder | 编程优化 |
-| 复杂推理 | deepseek-r1:7b | 推理能力强 |
-| 低配置机器 | gemma3:4b | 体积小、多模态 |
-| 专业任务 | qwen3:32b | 能力最强 |
+| 场景    | 推荐模型           | 原因        |
+| ----- | -------------- | --------- |
+| 日常对话  | qwen3:8b       | 中文友好，体积适中 |
+| 编程辅助  | qwen3-coder    | 编程优化      |
+| 复杂推理  | deepseek-r1:7b | 推理能力强     |
+| 低配置机器 | gemma3:4b      | 体积小、多模态   |
+| 专业任务  | qwen3:32b      | 能力最强      |
 
 ---
 
@@ -324,13 +324,13 @@ print(response)
 
 ### 6.1 环境变量
 
-| 变量 | 说明 | 默认值 |
-|------|------|--------|
-| OLLAMA_HOST | 服务地址 | 127.0.0.1:11434 |
-| OLLAMA_MODELS | 模型存储路径 | ~/.ollama/models |
-| OLLAMA_ORIGINS | 允许的跨域来源 | * |
-| OLLAMA_NUM_PARALLEL | 并行请求数 | 1 |
-| OLLAMA_MAX_LOADED_MODELS | 最大加载模型数 | 1 |
+| 变量                       | 说明      | 默认值              |
+| ------------------------ | ------- | ---------------- |
+| OLLAMA_HOST              | 服务地址    | 127.0.0.1:11434  |
+| OLLAMA_MODELS            | 模型存储路径  | ~/.ollama/models |
+| OLLAMA_ORIGINS           | 允许的跨域来源 | *                |
+| OLLAMA_NUM_PARALLEL      | 并行请求数   | 1                |
+| OLLAMA_MAX_LOADED_MODELS | 最大加载模型数 | 1                |
 
 ### 6.2 GPU加速
 
@@ -427,6 +427,7 @@ ollama pull qwen3
 ### Q5: API调用报错？
 
 **检查清单**：
+
 1. 确认Ollama服务正在运行：`ollama serve`
 2. 确认端口正确：默认11434
 3. 确认模型已下载：`ollama list`
@@ -437,12 +438,12 @@ ollama pull qwen3
 
 ### 8.1 官方资源
 
-| 资源 | 链接 |
-|------|------|
-| Ollama官网 | https://ollama.com/ |
-| Ollama GitHub | https://github.com/ollama/ollama |
-| 模型库 | https://ollama.com/library |
-| 文档 | https://github.com/ollama/ollama/tree/main/docs |
+| 资源            | 链接                                              |
+| ------------- | ----------------------------------------------- |
+| Ollama官网      | https://ollama.com/                             |
+| Ollama GitHub | https://github.com/ollama/ollama                |
+| 模型库           | https://ollama.com/library                      |
+| 文档            | https://github.com/ollama/ollama/tree/main/docs |
 
 ### 8.2 学习路径
 
