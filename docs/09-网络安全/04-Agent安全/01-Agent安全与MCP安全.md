@@ -132,4 +132,4 @@ def filter_output(output: str) -> str:
 
 ---
 
-[上一章：EU AI Act合规](./12-EU AI Act合规.md) | [下一章：AI红队测试标准](./14-AI红队测试标准.md) | [返回技术栈清单](./00-技术栈清单.md)
+[上一章：EU AI Act合规](../03-合规要求/03-EU AI Act合规.md) | [下一章：Prompt注入防御](./02-Prompt注入防御.md) | [返回技术栈清单](./00-技术栈清单.md)

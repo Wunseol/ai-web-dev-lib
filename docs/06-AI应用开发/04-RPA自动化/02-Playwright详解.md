@@ -512,7 +512,7 @@ except Exception as e:
 完成本学习文档后，建议继续学习：
 
 - [05_LangChain基础.md](./05-LangChain基础.md) - 学习LangChain框架
-- [11_Dify平台.md](./11-Dify平台.md) - 学习低代码AI应用平台
+- [Dify平台详解](../02-工作流设计/05-Dify平台.md) - 学习低代码AI应用平台
 
 ---
 
