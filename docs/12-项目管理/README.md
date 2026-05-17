@@ -31,7 +31,8 @@ GitHub项目 → Git版本控制 → AI项目 → 团队协作 → CI/CD → 文
 | 3 | GitHub分支管理 | [查看](./01-GitHub项目管理/03-GitHub分支管理.md) |
 | 4 | GitHub Actions实战 | [查看](./01-GitHub项目管理/04-GitHub Actions实战.md) |
 | 5 | GitHub项目协作 | [查看](./01-GitHub项目管理/05-GitHub项目协作.md) |
-| 6 | GitHub 项目负责人权限管理与团队协作规范学习文档 | [查看](./01-GitHub项目管理/GitHub 项目负责人权限管理与团队协作规范学习文档.md) |
+| 6 | GitHub仓库路径迁移 | [查看](./01-GitHub项目管理/06-GitHub仓库路径迁移.md) |
+| 7 | GitHub权限与协作规范 | [查看](./01-GitHub项目管理/07-GitHub权限与协作规范.md) |
 ### 02-Git版本控制
 
 | 序号 | 文档名称 | 链接 |

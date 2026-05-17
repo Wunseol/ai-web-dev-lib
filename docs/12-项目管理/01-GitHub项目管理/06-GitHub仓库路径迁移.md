@@ -1,4 +1,4 @@
-# GitHub 仓库更换本地存放路径（GitHub Desktop 适配版）
+# GitHub仓库路径迁移
 
 ## 适用场景
 
