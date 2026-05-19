@@ -33,20 +33,22 @@
 | 4 | Java后端开发 | 选学 | [查看](./01-运行时与语言/04-Java后端开发.md) |
 | 5 | Bun运行时 | 选学 | [查看](./01-运行时与语言/05-Bun运行时.md) |
 
-### 02-Web框架与架构
+### 02-Node.js框架
 
 | 序号 | 文档名称 | 必学/选学 | 链接 |
 |------|----------|-----------|------|
-| 1 | Express框架 | 必学 | [查看](./02-Web框架与架构/01-Express框架.md) |
-| 2 | NestJS框架 | 选学 | [查看](./02-Web框架与架构/02-NestJS框架.md) |
-| 3 | Fastify框架 | 选学 | [查看](./02-Web框架与架构/03-Fastify框架.md) |
-| 4 | Hono框架 | 选学 | [查看](./02-Web框架与架构/04-Hono框架.md) |
-| 5 | tRPC框架 | 选学 | [查看](./02-Web框架与架构/05-tRPC框架.md) |
-| 6 | FastAPI框架 | 必学 | [查看](./02-Web框架与架构/06-FastAPI框架.md) |
-| 7 | Django框架 | 选学 | [查看](./02-Web框架与架构/07-Django框架.md) |
-| 8 | Gin框架 | 选学 | [查看](./02-Web框架与架构/08-Gin框架.md) |
-| 9 | Spring Boot框架 | 选学 | [查看](./02-Web框架与架构/09-Spring Boot框架.md) |
-| 10 | 微服务架构 | 选学 | [查看](./02-Web框架与架构/10-微服务架构.md) |
+| 1 | Express框架 | 必学 | [查看](./02-Node.js框架/01-Express框架.md) |
+| 2 | NestJS框架 | 选学 | [查看](./02-Node.js框架/02-NestJS框架.md) |
+| 3 | Fastify框架 | 选学 | [查看](./02-Node.js框架/03-Fastify框架.md) |
+| 4 | Hono框架 | 选学 | [查看](./02-Node.js框架/04-Hono框架.md) |
+| 5 | tRPC框架 | 选学 | [查看](./02-Node.js框架/05-tRPC框架.md) |
+
+### 03-Python框架
+
+| 序号 | 文档名称 | 必学/选学 | 链接 |
+|------|----------|-----------|------|
+| 1 | FastAPI框架 | 必学 | [查看](./03-Python框架/06-FastAPI框架.md) |
+| 2 | Django框架 | 选学 | [查看](./03-Python框架/07-Django框架.md) |
 
 ### 04-数据库
 
@@ -74,8 +76,8 @@
 
 | 序号 | 案例名称 | 技术栈 | 链接 |
 |------|----------|--------|------|
-| 1 | RESTful API服务 | Node.js + Express + Prisma ORM + PostgreSQL | [查看](./06-案例/01-RESTful API服务.md) |
-| 2 | Python API服务 | Python + FastAPI + SQLAlchemy + SQLite | [查看](./06-案例/02-Python API服务.md) |
+| 1 | RESTful API服务 | Node.js + Express + Prisma ORM + PostgreSQL | [查看](./07-案例/01-RESTful API服务.md) |
+| 2 | Python API服务 | Python + FastAPI + SQLAlchemy + SQLite | [查看](./07-案例/02-Python API服务.md) |
 
 ---
 
