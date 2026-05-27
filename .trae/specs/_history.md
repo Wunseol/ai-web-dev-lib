@@ -1,5 +1,22 @@
 # 项目变更历史
 
+## 2026年5月 - .trae 计划文档重构
+
+### 已完成任务
+
+| 任务 | 说明 | 状态 |
+|------|------|------|
+| 重构 deep-structure-optimization spec | 更新12处旧目录引用，标记已完成任务，添加历史标记 | ✅ |
+| 重构 rename-case-directories spec | 移除 docs/ 前缀，修正重命名映射编号，标记 Task 3-4 完成 | ✅ |
+| 为已完成 spec 添加历史标记 | align-granularity、audit-project-structure、optimize-doc-quality、understand-project 共6处标记 | ✅ |
+| 重构项目优化状态.md | 10方向→13方向架构，更新所有方向名和文档数 | ✅ |
+| 重构项目优化计划.md | 更新目录引用，移除 docs/ 前缀，标记已完成 | ✅ |
+| 重构 directory_restructure_plan.md | 修正路径引用，标记已完成/未执行状态 | ✅ |
+| 重构 project-structure-alignment_plan.md | 移除 docs/ 前缀，修正目录名，标记已完成 | ✅ |
+| 更新其他7个 plan 文档 | 移除 docs/ 前缀、修正方向编号、更新路径引用 | ✅ |
+
+---
+
 ## 2026年5月 - 优化计划完成审计
 
 ### 已完成任务
