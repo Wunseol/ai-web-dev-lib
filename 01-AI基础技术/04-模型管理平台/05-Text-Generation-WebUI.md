@@ -211,3 +211,5 @@ git clone https://github.com/xxx/extension-name
 
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队
+
+[← 上一篇](04-Lobe Chat部署.md) | [返回目录](../README.md) | [下一篇 →](06-Cherry Studio使用.md)

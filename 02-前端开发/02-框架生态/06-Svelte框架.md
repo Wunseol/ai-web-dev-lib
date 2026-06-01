@@ -782,4 +782,4 @@ Svelte基础 → Runes响应式 → 组件通信 → SvelteKit路由 → 数据�
 
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](05-Nuxt.js框架.md) | [返回目录](../README.md) | [下一篇 →](07-Astro框架.md)

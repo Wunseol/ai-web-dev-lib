@@ -301,7 +301,7 @@ asyncio.run(websocket_client())
 
 > **详细学习请参考**: [MQTT通信协议](../01-IoT基础/02-MQTT通信协议.md) · [Mosquitto部署](../04-通信部署/01-Mosquitto部署.md) · [EMQX部署详解](../04-通信部署/02-EMQX部署详解.md)
 
-[← 返回导航](./README.md)
-
 > 文档更新时间：2026-05-06
 > 维护者：镜星人工智能科技团队
+
+[← 上一篇](02-IoT云平台集成.md) | [返回目录](../README.md) | [下一篇 →](04-IoT数据采集与处理.md)

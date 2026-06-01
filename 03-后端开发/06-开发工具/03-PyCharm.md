@@ -434,10 +434,8 @@ pip install package_name -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 ---
 
-[← 返回导航](../README.md)
-
----
-
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
 *版本信息更新：参照PyCharm官网最新发布*
+
+[← 上一篇](02-IntelliJ IDEA.md) | [返回目录](../README.md)

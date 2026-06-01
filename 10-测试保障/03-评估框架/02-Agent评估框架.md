@@ -147,7 +147,7 @@ results = ls_evaluate(
 
 ---
 
-[上一章：LLM-as-Judge评估](./15-LLM-as-Judge评估.md) | [返回技术栈清单](./00-技术栈清单.md)
-
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队
+
+[← 上一篇](01-LLM-as-Judge评估.md) | [返回目录](../README.md) | [下一篇 →](03-TruLens实战.md)

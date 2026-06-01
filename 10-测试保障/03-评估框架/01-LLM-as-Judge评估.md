@@ -117,7 +117,7 @@ def pairwise_judge(question: str, answer_a: str, answer_b: str) -> str:
 
 ---
 
-[上一章：OpenTelemetry](./13-OpenTelemetry.md) | [下一章：Agent评估框架](./16-Agent评估框架.md) | [返回技术栈清单](./00-技术栈清单.md)
-
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队
+
+[返回目录](../README.md) | [下一篇 →](02-Agent评估框架.md)

@@ -452,3 +452,5 @@ export_to_gif(output.frames[0], "cat_animation.gif")
 > ⚠️ 开源模型版本迭代较快，模型权重和API接口可能随版本更新调整
 > 文档更新时间：2026-05-04
 > 维护者：镜星人工智能科技团队
+
+[← 上一篇](03-Sora与可灵.md) | [返回目录](../README.md)

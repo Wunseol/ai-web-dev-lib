@@ -1844,4 +1844,4 @@ window.addEventListener('unhandledrejection', (event) => {
 
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](01-HTML与CSS基础.md) | [返回目录](../README.md) | [下一篇 →](03-TypeScript详解.md)

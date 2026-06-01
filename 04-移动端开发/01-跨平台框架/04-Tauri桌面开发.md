@@ -970,4 +970,4 @@ npm run tauri icon /path/to/icon.png
 
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](03-Capacitor跨平台.md) | [返回目录](../README.md)

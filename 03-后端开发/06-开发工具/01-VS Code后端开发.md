@@ -391,10 +391,8 @@ code --install-extension ms-azuretools.vscode-docker
 
 ---
 
-[← 返回导航](../README.md)
-
----
-
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
 *版本信息更新：参照VS Code官网最新发布*
+
+[返回目录](../README.md) | [下一篇 →](02-IntelliJ IDEA.md)

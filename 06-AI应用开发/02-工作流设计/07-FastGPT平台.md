@@ -456,7 +456,7 @@ docker exec pgvector pg_dump fastgpt > backup.sql
 
 ---
 
-[← 返回导航](./README.md)
-
 > 文档更新时间：2026-05-17
 > 维护者：镜星人工智能科技团队
+
+[← 上一篇](06-Coze平台详解.md) | [返回目录](../README.md) | [下一篇 →](08-AnythingLLM平台.md)

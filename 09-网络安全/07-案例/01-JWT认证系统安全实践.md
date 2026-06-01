@@ -1314,7 +1314,7 @@ async function refreshAccessToken() {
 
 ---
 
-[← 返回导航](../README.md)
-
 > 文档更新时间：2026-04-30
 > 维护者：镜星人工智能科技团队
+
+[返回目录](../README.md) | [下一篇 →](02-OAuth2.0第三方登录.md)

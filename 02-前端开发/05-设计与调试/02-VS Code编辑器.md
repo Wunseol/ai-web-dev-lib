@@ -429,10 +429,8 @@ code --install-extension esbenp.prettier-vscode
 
 ---
 
-[← 返回导航](../README.md)
-
----
-
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
 *版本信息更新：参照VS Code官网最新发布*
+
+[← 上一篇](01-Chrome DevTools.md) | [返回目录](../README.md) | [下一篇 →](03-WebStorm IDE.md)

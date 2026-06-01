@@ -146,7 +146,6 @@ DATABASE_URL=sqlite:///./app.db
 ```python
 from pydantic_settings import BaseSettings
 
-
 class Settings(BaseSettings):
     SECRET_KEY: str = "your-secret-key-change-in-production"
     ALGORITHM: str = "HS256"
@@ -154,7 +153,6 @@ class Settings(BaseSettings):
     DATABASE_URL: str = "sqlite:///./app.db"
 
     model_config = {"env_file": ".env"}
-
 
 settings = Settings()
 ```
@@ -180,10 +178,8 @@ engine = create_engine(
 
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
-
 class Base(DeclarativeBase):
     pass
-
 
 def get_db():
     db = SessionLocal()
@@ -207,7 +203,6 @@ from sqlalchemy.orm import relationship
 
 from app.database import Base
 
-
 class User(Base):
     __tablename__ = "users"
 
@@ -229,7 +224,6 @@ from sqlalchemy import Column, Integer, String, Text, DateTime, ForeignKey, func
 from sqlalchemy.orm import relationship
 
 from app.database import Base
-
 
 class Post(Base):
     __tablename__ = "posts"
@@ -264,11 +258,9 @@ from datetime import datetime
 
 from pydantic import BaseModel, EmailStr, field_validator
 
-
 class UserBase(BaseModel):
     email: str
     name: str
-
 
 class UserCreate(UserBase):
     password: str
@@ -280,11 +272,9 @@ class UserCreate(UserBase):
             raise ValueError("密码长度不能少于6位")
         return v
 
-
 class UserUpdate(BaseModel):
     name: str | None = None
     email: str | None = None
-
 
 class UserResponse(UserBase):
     id: int
@@ -292,7 +282,6 @@ class UserResponse(UserBase):
     created_at: datetime
 
     model_config = {"from_attributes": True}
-
 
 class UserListResponse(BaseModel):
     users: list[UserResponse]
@@ -306,20 +295,16 @@ from datetime import datetime
 
 from pydantic import BaseModel, field_validator
 
-
 class PostBase(BaseModel):
     title: str
     content: str | None = None
 
-
 class PostCreate(PostBase):
     pass
-
 
 class PostUpdate(BaseModel):
     title: str | None = None
     content: str | None = None
-
 
 class PostResponse(PostBase):
     id: int
@@ -328,12 +313,10 @@ class PostResponse(PostBase):
 
     model_config = {"from_attributes": True}
 
-
 class PostWithAuthorResponse(PostResponse):
     author: "UserResponse"
 
     model_config = {"from_attributes": True}
-
 
 from app.schemas.user import UserResponse
 
@@ -345,11 +328,9 @@ PostWithAuthorResponse.model_rebuild()
 ```python
 from pydantic import BaseModel
 
-
 class Token(BaseModel):
     access_token: str
     token_type: str = "bearer"
-
 
 class TokenData(BaseModel):
     user_id: int | None = None
@@ -383,14 +364,11 @@ from app.config import settings
 
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 
-
 def hash_password(password: str) -> str:
     return pwd_context.hash(password)
 
-
 def verify_password(plain_password: str, hashed_password: str) -> bool:
     return pwd_context.verify(plain_password, hashed_password)
-
 
 def create_access_token(data: dict, expires_delta: timedelta | None = None) -> str:
     to_encode = data.copy()
@@ -399,7 +377,6 @@ def create_access_token(data: dict, expires_delta: timedelta | None = None) -> s
     )
     to_encode.update({"exp": expire})
     return jwt.encode(to_encode, settings.SECRET_KEY, algorithm=settings.ALGORITHM)
-
 
 def decode_access_token(token: str) -> dict | None:
     try:
@@ -428,7 +405,6 @@ from app.services.auth import decode_access_token
 
 oauth2-scheme = OAuth2PasswordBearer(tokenUrl="/api/auth/login")
 
-
 def get_current_user(
     token: str = Depends(oauth2-scheme),
     db: Session = Depends(get_db),
@@ -455,7 +431,6 @@ def get_current_user(
             headers={"WWW-Authenticate": "Bearer"},
         )
     return user
-
 
 def require_admin(current_user: User = Depends(get_current_user)) -> User:
     if current_user.role != "admin":
@@ -487,7 +462,6 @@ from app.services.auth import hash_password, verify_password, create_access_toke
 
 router = APIRouter(prefix="/api/auth", tags=["认证"])
 
-
 @router.post("/register", response_model=UserResponse, status_code=status.HTTP_201-CREATED)
 def register(user_in: UserCreate, db: Session = Depends(get_db)):
     existing = db.query(User).filter(User.email == user_in.email).first()
@@ -505,7 +479,6 @@ def register(user_in: UserCreate, db: Session = Depends(get_db)):
     db.commit()
     db.refresh(user)
     return user
-
 
 @router.post("/login", response_model=Token)
 def login(form_data: OAuth2PasswordRequestForm = Depends(), db: Session = Depends(get_db)):
@@ -538,7 +511,6 @@ from app.services.auth import hash_password
 
 router = APIRouter(prefix="/api/users", tags=["用户"])
 
-
 @router.get("/", response_model=UserListResponse)
 def list_users(
     skip: int = 0,
@@ -551,11 +523,9 @@ def list_users(
     users = query.offset(skip).limit(limit).all()
     return UserListResponse(users=users, total=total)
 
-
 @router.get("/me", response_model=UserResponse)
 def read_current_user(current_user: User = Depends(get_current_user)):
     return current_user
-
 
 @router.get("/{user_id}", response_model=UserResponse)
 def read_user(user_id: int, db: Session = Depends(get_db)):
@@ -566,7 +536,6 @@ def read_user(user_id: int, db: Session = Depends(get_db)):
             detail="用户不存在",
         )
     return user
-
 
 @router.put("/{user_id}", response_model=UserResponse)
 def update_user(
@@ -600,7 +569,6 @@ def update_user(
     db.refresh(user)
     return user
 
-
 @router.delete("/{user_id}", status_code=status.HTTP_204-NO_CONTENT)
 def delete_user(
     user_id: int,
@@ -631,7 +599,6 @@ from app.schemas.post import PostCreate, PostUpdate, PostResponse, PostWithAutho
 
 router = APIRouter(prefix="/api/posts", tags=["文章"])
 
-
 @router.post("/", response_model=PostResponse, status_code=status.HTTP_201-CREATED)
 def create_post(
     post_in: PostCreate,
@@ -648,12 +615,10 @@ def create_post(
     db.refresh(post)
     return post
 
-
 @router.get("/", response_model=list[PostResponse])
 def list_posts(skip: int = 0, limit: int = 10, db: Session = Depends(get_db)):
     posts = db.query(Post).offset(skip).limit(limit).all()
     return posts
-
 
 @router.get("/{post_id}", response_model=PostWithAuthorResponse)
 def read_post(post_id: int, db: Session = Depends(get_db)):
@@ -669,7 +634,6 @@ def read_post(post_id: int, db: Session = Depends(get_db)):
             detail="文章不存在",
         )
     return post
-
 
 @router.put("/{post_id}", response_model=PostResponse)
 def update_post(
@@ -695,7 +659,6 @@ def update_post(
     db.commit()
     db.refresh(post)
     return post
-
 
 @router.delete("/{post_id}", status_code=status.HTTP_204-NO_CONTENT)
 def delete_post(
@@ -762,7 +725,6 @@ app.include_router(auth_router)
 app.include_router(users_router)
 app.include_router(posts_router)
 
-
 @app.get("/")
 def root():
     return {"message": "用户管理API服务运行中", "docs": "/docs"}
@@ -803,7 +765,6 @@ from fastapi import FastAPI
 
 app = FastAPI()
 
-
 @app.get("/items/{item_id}")
 def read_item(item_id: int, q: str | None = None):
     return {"item_id": item_id, "q": q}
@@ -820,11 +781,9 @@ def read_item(item_id: int, q: str | None = None):
 ```python
 from enum import Enum
 
-
 class ItemType(str, Enum):
     book = "book"
     electronics = "electronics"
-
 
 @app.get("/items/{item_type}/{item_id}")
 def read_typed_item(item_type: ItemType, item_id: int):
@@ -842,10 +801,8 @@ FastAPI的依赖注入系统是其核心特性，通过 `Depends()` 声明依赖
 ```python
 from fastapi import Depends
 
-
 def common_parameters(q: str | None = None, skip: int = 0, limit: int = 100):
     return {"q": q, "skip": skip, "limit": limit}
-
 
 @app.get("/items")
 def read_items(commons: dict = Depends(common_parameters)):
@@ -862,10 +819,8 @@ def get_db():
     finally:
         db.close()
 
-
 def get_current_user(token: str = Depends(oauth2-scheme), db: Session = Depends(get_db)):
     ...
-
 
 def require_admin(user: User = Depends(get_current_user)):
     ...
@@ -881,7 +836,6 @@ def require_admin(user: User = Depends(get_current_user)):
 
 ```python
 from pydantic import BaseModel, EmailStr, field_validator
-
 
 class UserCreate(BaseModel):
     name: str
@@ -902,7 +856,6 @@ class UserCreate(BaseModel):
 class Address(BaseModel):
     city: str
     street: str
-
 
 class UserWithAddress(BaseModel):
     name: str
@@ -949,11 +902,9 @@ from app.schemas.user import UserCreate, UserResponse
 
 router = APIRouter()
 
-
 @router.post("/", response_model=UserResponse, status_code=201)
 def create_user(user_in: UserCreate):
     ...
-
 
 @router.get("/", response_model=list[UserResponse])
 def list_users():
@@ -974,7 +925,6 @@ def list_users():
 async def async_endpoint():
     await some_async_operation()
     return {"status": "ok"}
-
 
 @app.get("/sync-example")
 def sync_endpoint():
@@ -997,10 +947,8 @@ from sqlalchemy import Column, Integer, String, Text, DateTime, ForeignKey
 from sqlalchemy.orm import DeclarativeBase, relationship
 from sqlalchemy import func
 
-
 class Base(DeclarativeBase):
     pass
-
 
 class User(Base):
     __tablename__ = "users"
@@ -1011,7 +959,6 @@ class User(Base):
     hashed_password = Column(String, nullable=False)
 
     posts = relationship("Post", back_populates="author", lazy="selectin")
-
 
 class Post(Base):
     __tablename__ = "posts"
@@ -1046,7 +993,6 @@ from sqlalchemy.orm import sessionmaker
 
 engine = create_engine("sqlite:///./app.db")
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
-
 
 def get_db():
     db = SessionLocal()
@@ -1165,7 +1111,6 @@ class User(Base):
 from fastapi.security import OAuth2PasswordBearer, OAuth2PasswordRequestForm
 
 oauth2-scheme = OAuth2PasswordBearer(tokenUrl="/api/auth/login")
-
 
 @router.post("/login")
 def login(form_data: OAuth2PasswordRequestForm = Depends()):
@@ -1375,4 +1320,4 @@ pip install bcrypt --only-binary=bcrypt
 
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](01-RESTful API服务.md) | [返回目录](../README.md)

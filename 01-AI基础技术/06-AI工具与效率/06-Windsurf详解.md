@@ -181,3 +181,5 @@ Windsurf是原Codeium品牌升级后的免费AI编码助手，提供AI原生IDE�
 
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队
+
+[← 上一篇](05-Cursor详解.md) | [返回目录](../README.md) | [下一篇 →](07-Claude Code CLI详解.md)

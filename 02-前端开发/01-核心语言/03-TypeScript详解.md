@@ -1004,4 +1004,4 @@ x = y;
 
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](02-JavaScript基础.md) | [返回目录](../README.md)

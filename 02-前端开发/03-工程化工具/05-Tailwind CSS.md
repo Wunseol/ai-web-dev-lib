@@ -1120,4 +1120,4 @@ npx @tailwindcss/upgrade
 
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](04-Biome代码工具.md) | [返回目录](../README.md)

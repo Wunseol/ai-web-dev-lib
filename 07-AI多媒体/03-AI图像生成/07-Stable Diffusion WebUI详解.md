@@ -682,3 +682,5 @@ response = requests.post(url, headers=headers, json=data)
 > ⚠️ Stability AI API版本和端点可能随更新变化
 > 文档更新时间：2026-05-05
 > 维护者：镜星人工智能科技团队
+
+[← 上一篇](06-LiblibAI平台.md) | [返回目录](../README.md)

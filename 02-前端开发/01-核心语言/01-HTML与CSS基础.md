@@ -1384,4 +1384,4 @@ HTML基础语法 → HTML语义化标签 → CSS基础选择器 → CSS盒模型
 
 ---
 
-[← 返回导航](../README.md)
+[返回目录](../README.md) | [下一篇 →](02-JavaScript基础.md)

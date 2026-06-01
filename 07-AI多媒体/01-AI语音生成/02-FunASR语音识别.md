@@ -406,3 +406,5 @@ transcribe_meeting("meeting.wav", "meeting_minutes.txt")
 > ⚠️ FunASR版本更新频繁，模型和API可能随版本变化，请以GitHub仓库为准
 > 文档更新时间：2026-05-04
 > 维护者：镜星人工智能科技团队
+
+[← 上一篇](01-语音服务集成.md) | [返回目录](../README.md) | [下一篇 →](03-indextts2语音合成.md)

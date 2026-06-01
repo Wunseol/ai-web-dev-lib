@@ -364,3 +364,5 @@ LiblibAI已上线数字人功能，支持：
 > ⚠️ LiblibAI平台功能与模型持续更新，API接口可能随版本变化
 > 文档更新时间：2026-05-04
 > 维护者：镜星人工智能科技团队
+
+[← 上一篇](05-GPT-Image-2图像生成.md) | [返回目录](../README.md) | [下一篇 →](07-Stable Diffusion WebUI详解.md)

@@ -217,3 +217,5 @@ python convert-hf-to-gguf.py /path/to/model \
 
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队
+
+[← 上一篇](03-vLLM生产级推理.md) | [返回目录](../README.md) | [下一篇 →](05-推理模型详解.md)

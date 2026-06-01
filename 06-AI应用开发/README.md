@@ -1,6 +1,6 @@
 # AI应用开发方向
 > **AI应用开发与自动化核心技术**
-> 架构层级：能力层
+> 架构层级：AI能力层
 
 本方向涵盖AI应用开发与自动化核心技术的核心技术，适合相关岗位人员学习。
 
@@ -15,20 +15,22 @@
 ## 二、学习路径
 
 ```
-开发基础 → 工作流设计 → Agent开发 → 协议与工具 → 系统架构
+开发基础与界面 → 工作流设计 → Agent开发 → 协议与工具 → 系统架构
 ```
 
 ---
 
 ## 三、文档导航
 
-### 01-开发基础
+### 01-开发基础与界面
 
 | 序号 | 文档名称 | 链接 |
 |------|----------|------|
-| 1 | Python开发基础（API开发方向） | [查看](./01-开发基础/01-Python API开发基础.md) |
-| 2 | FastAPI基础 | [查看](./01-开发基础/02-FastAPI基础.md) |
-| 3 | Go AI API开发基础 | [查看](./01-开发基础/03-Go AI API开发基础.md) |
+| 1 | Python开发基础（API开发方向） | [查看](./01-开发基础与界面/01-Python API开发基础.md) |
+| 2 | FastAPI基础 | [查看](./01-开发基础与界面/02-FastAPI基础.md) |
+| 3 | Go AI API开发基础 | [查看](./01-开发基础与界面/03-Go AI API开发基础.md) |
+| 4 | Gradio应用开发（开源） | [查看](./01-开发基础与界面/04-Gradio应用开发.md) |
+| 5 | Streamlit应用开发（开源） | [查看](./01-开发基础与界面/05-Streamlit应用开发.md) |
 ### 02-工作流设计
 
 | 序号 | 文档名称 | 链接 |
@@ -42,61 +44,51 @@
 | 7 | FastGPT平台 | [查看](./02-工作流设计/07-FastGPT平台.md) |
 | 8 | AnythingLLM平台（开源） | [查看](./02-工作流设计/08-AnythingLLM平台.md) |
 
-### 03-界面开发
+### 03-RPA自动化
 
 | 序号 | 文档名称 | 链接 |
 |------|----------|------|
-| 1 | Gradio应用开发（开源） | [查看](./03-界面开发/01-Gradio应用开发.md) |
-| 2 | Streamlit应用开发（开源） | [查看](./03-界面开发/02-Streamlit应用开发.md) |
-### 04-RPA自动化
+| 1 | RPA基础概念 | [查看](./03-RPA自动化/01-RPA基础概念.md) |
+| 2 | Playwright详解 | [查看](./03-RPA自动化/02-Playwright详解.md) |
+| 3 | Selenium自动化（开源） | [查看](./03-RPA自动化/03-Selenium自动化.md) |
+| 4 | 影刀RPA详解 | [查看](./03-RPA自动化/04-影刀RPA详解.md) |
+### 04-Agent框架
 
 | 序号 | 文档名称 | 链接 |
 |------|----------|------|
-| 1 | RPA基础概念 | [查看](./04-RPA自动化/01-RPA基础概念.md) |
-| 2 | Playwright详解 | [查看](./04-RPA自动化/02-Playwright详解.md) |
-| 3 | Selenium自动化（开源） | [查看](./04-RPA自动化/03-Selenium自动化.md) |
-| 4 | 影刀RPA详解 | [查看](./04-RPA自动化/04-影刀RPA详解.md) |
-### 05-Agent框架
+| 1 | AI Agent开发 | [查看](./04-Agent框架/01-AI Agent开发.md) |
+| 2 | LangChain基础 | [查看](./04-Agent框架/02-LangChain基础.md) |
+| 3 | LangGraph详解（开源） | [查看](./04-Agent框架/03-LangGraph详解.md) |
+| 4 | OpenAI Agents SDK详解 | [查看](./04-Agent框架/04-OpenAI Agents SDK详解.md) |
+| 5 | AutoGPT详解（开源） | [查看](./04-Agent框架/05-AutoGPT详解.md) |
+| 6 | AutoGen详解（开源） | [查看](./04-Agent框架/06-AutoGen详解.md) |
+| 7 | CrewAI详解（开源） | [查看](./04-Agent框架/07-CrewAI详解.md) |
+| 8 | Semantic Kernel详解（开源） | [查看](./04-Agent框架/08-Semantic Kernel详解.md) |
+
+### 05-协议与工具
 
 | 序号 | 文档名称 | 链接 |
 |------|----------|------|
-| 1 | AI Agent开发 | [查看](./05-Agent框架/01-AI Agent开发.md) |
-| 2 | LangChain基础 | [查看](./05-Agent框架/02-LangChain基础.md) |
-| 3 | LangGraph详解（开源） | [查看](./05-Agent框架/03-LangGraph详解.md) |
-| 4 | OpenAI Agents SDK详解 | [查看](./05-Agent框架/04-OpenAI Agents SDK详解.md) |
-| 5 | AutoGPT详解（开源） | [查看](./05-Agent框架/05-AutoGPT详解.md) |
-| 6 | AutoGen详解（开源） | [查看](./05-Agent框架/06-AutoGen详解.md) |
-| 7 | CrewAI详解（开源） | [查看](./05-Agent框架/07-CrewAI详解.md) |
-| 8 | Semantic Kernel详解（开源） | [查看](./05-Agent框架/08-Semantic Kernel详解.md) |
-
-### 06-Agent协议
+| 1 | MCP协议详解 | [查看](./05-协议与工具/01-MCP协议详解.md) |
+| 2 | Function Call详解 | [查看](./05-协议与工具/02-Function Call详解.md) |
+| 3 | Structured Output详解 | [查看](./05-协议与工具/03-Structured Output详解.md) |
+| 4 | A2A协议基础 | [查看](./05-协议与工具/04-A2A协议基础.md) |
+| 5 | MCP Server开发 | [查看](./05-协议与工具/05-MCP Server开发.md) |
+| 6 | Google ADK与A2A协议 | [查看](./05-协议与工具/06-Google ADK与A2A协议.md) |
+### 06-集成部署与架构
 
 | 序号 | 文档名称 | 链接 |
 |------|----------|------|
-| 1 | Google ADK与A2A协议 | [查看](./06-Agent协议/01-Google ADK与A2A协议.md) |
-### 07-协议与工具
-
-| 序号 | 文档名称 | 链接 |
-|------|----------|------|
-| 1 | MCP协议详解 | [查看](./07-协议与工具/01-MCP协议详解.md) |
-| 2 | Function Call详解 | [查看](./07-协议与工具/02-Function Call详解.md) |
-| 3 | Structured Output详解 | [查看](./07-协议与工具/03-Structured Output详解.md) |
-| 4 | A2A协议基础 | [查看](./07-协议与工具/04-A2A协议基础.md) |
-| 5 | MCP Server开发 | [查看](./07-协议与工具/05-MCP Server开发.md) |
-### 08-集成部署与架构
-
-| 序号 | 文档名称 | 链接 |
-|------|----------|------|
-| 1 | Computer Use与Operator | [查看](./08-集成部署与架构/01-Computer Use与Operator.md) |
-| 2 | Vercel AI SDK详解 | [查看](./08-集成部署与架构/02-Vercel AI SDK详解.md) |
-| 3 | Hermes Agent详解 | [查看](./08-集成部署与架构/03-Hermes Agent详解.md) |
-| 4 | 系统架构设计 | [查看](./08-集成部署与架构/04-系统架构设计.md) |
-| 5 | LangServe部署（开源） | [查看](./08-集成部署与架构/05-LangServe部署.md) |
+| 1 | Computer Use与Operator | [查看](./06-集成部署与架构/01-Computer Use与Operator.md) |
+| 2 | Vercel AI SDK详解 | [查看](./06-集成部署与架构/02-Vercel AI SDK详解.md) |
+| 3 | Hermes Agent详解 | [查看](./06-集成部署与架构/03-Hermes Agent详解.md) |
+| 4 | 系统架构设计 | [查看](./06-集成部署与架构/04-系统架构设计.md) |
+| 5 | LangServe部署（开源） | [查看](./06-集成部署与架构/05-LangServe部署.md) |
 ## 四、实战案例
 
 | 序号 | 案例名称 | 链接 |
 |------|----------|------|
-| 1 | AI应用开发实战案例 | [查看](./09-案例/01-AI应用开发实战案例.md) |
+| 1 | AI应用开发实战案例 | [查看](./07-案例/01-AI应用开发实战案例.md) |
 ---
 
 [← 返回总导航](../README.md)

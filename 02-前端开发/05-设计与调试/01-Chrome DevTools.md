@@ -412,10 +412,8 @@ function calculate(a, b) {
 
 ---
 
-[← 返回导航](../README.md)
-
----
-
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
 *版本信息更新：参照Chrome DevTools官方文档*
+
+[返回目录](../README.md) | [下一篇 →](02-VS Code编辑器.md)

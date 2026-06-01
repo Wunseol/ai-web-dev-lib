@@ -134,9 +134,7 @@ class PostViewSet(viewsets.ModelViewSet):
 
 ---
 
-[← 返回导航](../README.md)
-
----
-
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
+
+[← 上一篇](06-FastAPI框架.md) | [返回目录](../README.md)
