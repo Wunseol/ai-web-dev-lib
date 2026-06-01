@@ -1,4 +1,4 @@
-﻿# PII检测工具 — 个人信息识别与保护
+# PII检测工具 — 个人信息识别与保护
 
 > PII（Personally Identifiable Information）检测工具用于识别和处理文本中的个人敏感信息，是数据安全和隐私保护的重要组成部分。
 

@@ -1,4 +1,4 @@
-﻿# FastGPT平台
+# FastGPT平台
 
 > **FastGPT**：开源知识库问答平台
 

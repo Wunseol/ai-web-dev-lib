@@ -1,4 +1,4 @@
-﻿# 案例：PostgreSQL全文搜索
+# 案例：PostgreSQL全文搜索
 
 > **PostgreSQL 18.x + Prisma 7.x + Express 实战**
 

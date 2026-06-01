@@ -1,4 +1,4 @@
-﻿# EMQX部署详解
+# EMQX部署详解
 
 > **EMQX部署详解**：企业级MQTT Broker
 

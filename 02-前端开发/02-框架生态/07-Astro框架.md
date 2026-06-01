@@ -1,4 +1,4 @@
-﻿# Astro框架
+# Astro框架
 
 > **Astro框架**：静态站点生成与Islands架构框架
 

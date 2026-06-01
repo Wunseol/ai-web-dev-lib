@@ -1,4 +1,4 @@
-﻿# Riffusion详解
+# Riffusion详解
 
 > **Riffusion**：基于Stable Diffusion的开源音乐生成模型
 

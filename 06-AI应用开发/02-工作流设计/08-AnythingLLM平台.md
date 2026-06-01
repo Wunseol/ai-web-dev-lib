@@ -1,4 +1,4 @@
-﻿# AnythingLLM平台（开源）
+# AnythingLLM平台（开源）
 
 > **AnythingLLM**：开源ChatGPT替代品
 

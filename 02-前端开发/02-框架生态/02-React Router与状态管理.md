@@ -1,4 +1,4 @@
-﻿# React Router与状态管理学习文档
+# React Router与状态管理学习文档
 
 > **React Router与状态管理**：React路由管理与Zustand状态管理方案
 

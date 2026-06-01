@@ -1,4 +1,4 @@
-﻿# Tailwind CSS
+# Tailwind CSS
 
 > **Tailwind CSS**：原子化CSS框架
 

@@ -1,4 +1,4 @@
-﻿# 案例：JWT认证系统安全实践
+# 案例：JWT认证系统安全实践
 
 > **JWT + Express + bcrypt + Helmet + Rate Limit + Zod + CORS 全栈安全实战**
 

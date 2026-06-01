@@ -1,4 +1,4 @@
-﻿# PlanetScale平台
+# PlanetScale平台
 
 > **无服务器MySQL数据库平台**
 

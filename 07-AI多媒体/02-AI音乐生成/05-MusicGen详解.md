@@ -1,4 +1,4 @@
-﻿# MusicGen详解
+# MusicGen详解
 
 > **MusicGen**：Meta开源的最强AI音乐生成模型
 

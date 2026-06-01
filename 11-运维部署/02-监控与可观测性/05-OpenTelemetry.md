@@ -1,4 +1,4 @@
-﻿# OpenTelemetry — 可观测性标准
+# OpenTelemetry — 可观测性标准
 
 > OpenTelemetry是一个开源的可观测性框架，提供统一的追踪、指标和日志收集标准。
 

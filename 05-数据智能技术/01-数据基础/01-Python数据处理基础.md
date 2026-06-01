@@ -1,4 +1,4 @@
-﻿# Python基础
+# Python基础
 
 > **Python基础**：大数据开发必备编程语言
 

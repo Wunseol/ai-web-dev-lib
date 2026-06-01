@@ -1,4 +1,4 @@
-﻿# Django框架学习文档
+# Django框架学习文档
 
 > **Django框架**：Python全功能Web框架
 

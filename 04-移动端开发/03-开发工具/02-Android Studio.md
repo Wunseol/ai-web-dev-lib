@@ -1,4 +1,4 @@
-﻿# Android Studio
+# Android Studio
 
 > **Android Studio**：Google官方Android开发IDE
 

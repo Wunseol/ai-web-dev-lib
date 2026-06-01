@@ -1,4 +1,4 @@
-﻿# ACE-Step详解
+# ACE-Step详解
 
 > **ACE-Step**：阿里开源的AI音乐生成模型，中文音乐生成优化
 

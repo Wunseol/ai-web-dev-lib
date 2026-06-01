@@ -1,4 +1,4 @@
-﻿# Docling文档解析
+# Docling文档解析
 
 > **Docling文档解析**：IBM开源的高质量文档解析工具
 

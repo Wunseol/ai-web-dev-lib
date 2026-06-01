@@ -1,4 +1,4 @@
-﻿# ClickHouse列式数据库
+# ClickHouse列式数据库
 
 > **高性能列式存储分析型数据库，专为OLAP场景设计**
 

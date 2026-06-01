@@ -1,4 +1,4 @@
-﻿# Grafana监控平台
+# Grafana监控平台
 
 > **Grafana监控平台**：开源监控可视化平台
 

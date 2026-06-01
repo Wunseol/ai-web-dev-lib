@@ -1,4 +1,4 @@
-﻿# LightRAG详解
+# LightRAG详解
 
 > **LightRAG详解**：简单快速的RAG框架
 

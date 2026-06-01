@@ -1,4 +1,4 @@
-﻿# Chrome DevTools
+# Chrome DevTools
 
 > **Chrome DevTools**：浏览器内置开发者调试工具
 

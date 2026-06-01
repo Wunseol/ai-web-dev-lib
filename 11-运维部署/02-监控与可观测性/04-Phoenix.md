@@ -1,4 +1,4 @@
-﻿# Phoenix — ML可观测性平台
+# Phoenix — ML可观测性平台
 
 > Phoenix是Arize AI开发的开源ML可观测性平台，专为LLM应用提供追踪、评估和监控功能。
 

@@ -1,4 +1,4 @@
-﻿# Hive大数据存储
+# Hive大数据存储
 
 > **基于Hadoop的数据仓库，将SQL转换为MapReduce执行**
 

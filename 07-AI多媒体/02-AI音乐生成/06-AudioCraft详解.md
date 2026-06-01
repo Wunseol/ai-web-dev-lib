@@ -1,4 +1,4 @@
-﻿# AudioCraft详解
+# AudioCraft详解
 
 > **AudioCraft**：Meta开源的AI音频生成框架，包含MusicGen和AudioGen
 

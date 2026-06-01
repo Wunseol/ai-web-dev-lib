@@ -1,4 +1,4 @@
-﻿# Semantic Kernel详解（开源）
+# Semantic Kernel详解（开源）
 
 > **Semantic Kernel**：微软AI编排框架
 

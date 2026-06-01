@@ -1,4 +1,4 @@
-﻿# PyCharm
+# PyCharm
 
 > **PyCharm**：JetBrains专业Python开发IDE
 

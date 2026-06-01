@@ -1,4 +1,4 @@
-﻿# GitHub Desktop实战
+# GitHub Desktop实战
 
 > **GitHub Desktop实战**：GitHub官方图形化客户端完整实操手册
 

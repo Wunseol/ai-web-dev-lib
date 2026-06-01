@@ -1,4 +1,4 @@
-﻿# IntelliJ IDEA
+# IntelliJ IDEA
 
 > **IntelliJ IDEA**：JetBrains专业Java开发IDE
 

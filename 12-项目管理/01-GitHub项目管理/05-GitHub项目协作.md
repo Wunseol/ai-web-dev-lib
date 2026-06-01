@@ -1,4 +1,4 @@
-﻿# GitHub项目协作
+# GitHub项目协作
 
 > **GitHub项目协作**：基于GitHub平台的团队协作完整指南
 

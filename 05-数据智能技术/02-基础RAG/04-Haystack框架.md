@@ -1,4 +1,4 @@
-﻿# Haystack框架
+# Haystack框架
 
 > **Haystack框架**：企业级RAG应用框架
 

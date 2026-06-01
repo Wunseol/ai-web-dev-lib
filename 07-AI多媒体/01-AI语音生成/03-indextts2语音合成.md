@@ -1,4 +1,4 @@
-﻿# indextts2语音合成（开源）
+# indextts2语音合成（开源）
 
 > **indextts2语音合成**：开源高质量TTS模型
 

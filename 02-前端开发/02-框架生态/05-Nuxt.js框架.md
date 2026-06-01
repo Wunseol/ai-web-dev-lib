@@ -1,4 +1,4 @@
-﻿# Nuxt.js框架
+# Nuxt.js框架
 
 > **Nuxt.js框架**：Vue.js全栈框架与服务端渲染
 

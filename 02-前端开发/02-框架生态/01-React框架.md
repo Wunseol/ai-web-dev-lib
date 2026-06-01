@@ -1,4 +1,4 @@
-﻿# React框架
+# React框架
 
 > **React框架**：Facebook开发的组件化前端UI框架
 

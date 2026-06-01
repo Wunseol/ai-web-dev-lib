@@ -1,4 +1,4 @@
-﻿# Go AI API开发基础
+# Go AI API开发基础
 
 &gt; **Go AI API开发基础**：高性能AI后端服务开发
 

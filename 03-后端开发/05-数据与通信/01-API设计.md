@@ -1,4 +1,4 @@
-﻿# API设计
+# API设计
 
 > **API设计**：RESTful与GraphQL接口设计
 

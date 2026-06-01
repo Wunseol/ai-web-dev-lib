@@ -1,4 +1,4 @@
-﻿# MCP协议详解
+# MCP协议详解
 
 > **MCP协议详解**：Model Context Protocol — AI工具集成标准
 

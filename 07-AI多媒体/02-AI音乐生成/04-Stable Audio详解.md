@@ -1,4 +1,4 @@
-﻿# Stable Audio详解
+# Stable Audio详解
 
 > **Stable Audio**：Stability AI出品的AI音频生成平台，支持本地部署
 

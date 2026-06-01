@@ -1,4 +1,4 @@
-﻿# LiblibAI平台
+# LiblibAI平台
 
 > **LiblibAI平台**：中国领先的AI创作平台
 

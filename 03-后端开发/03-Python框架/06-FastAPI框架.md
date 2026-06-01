@@ -1,4 +1,4 @@
-﻿# FastAPI框架学习文档
+# FastAPI框架学习文档
 
 > **FastAPI框架**：Python现代高性能Web框架
 

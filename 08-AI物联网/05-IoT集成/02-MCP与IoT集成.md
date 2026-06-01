@@ -1,4 +1,4 @@
-﻿# MCP与IoT集成
+# MCP与IoT集成
 
 > **MCP与IoT集成**：通过MCP协议将AI Agent与IoT设备连接
 

@@ -1,4 +1,4 @@
-﻿# Node.js开发
+# Node.js开发
 
 > **Node.js开发**：基于V8引擎的JavaScript服务端运行时
 

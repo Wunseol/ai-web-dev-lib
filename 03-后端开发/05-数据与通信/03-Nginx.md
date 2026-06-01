@@ -1,4 +1,4 @@
-﻿# Nginx
+# Nginx
 
 > **Nginx**：高性能Web服务器与反向代理
 

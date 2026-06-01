@@ -1,4 +1,4 @@
-﻿# Google ADK与A2A协议
+# Google ADK与A2A协议
 
 > **Google ADK与A2A协议**：Google Agent Development Kit 与 Agent-to-Agent 通信协议
 

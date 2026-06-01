@@ -1,4 +1,4 @@
-﻿# 案例：React组件测试
+# 案例：React组件测试
 
 > **Jest 30.x + Testing Library 16.x + MSW 2.x 实战**
 

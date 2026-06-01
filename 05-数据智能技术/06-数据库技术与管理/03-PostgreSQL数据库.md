@@ -1,4 +1,4 @@
-﻿# PostgreSQL数据库
+# PostgreSQL数据库
 
 > **高级关系型数据库**
 

@@ -1,4 +1,4 @@
-﻿# React Native开发
+# React Native开发
 
 > **React Native开发**：Facebook跨平台原生应用框架
 

@@ -1,4 +1,4 @@
-﻿# Vercel AI SDK详解
+# Vercel AI SDK详解
 
 > **Vercel AI SDK**：React/Next.js AI应用开发工具包
 

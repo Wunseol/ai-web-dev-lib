@@ -1,4 +1,4 @@
-﻿# ComfyUI详解（开源）
+# ComfyUI详解（开源）
 
 > **ComfyUI详解**：节点式Stable Diffusion界面
 

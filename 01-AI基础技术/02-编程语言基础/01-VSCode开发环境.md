@@ -1,4 +1,4 @@
-﻿# VSCode开发环境
+# VSCode开发环境
 
 > **VSCode开发环境**：AI开发必备编辑器
 

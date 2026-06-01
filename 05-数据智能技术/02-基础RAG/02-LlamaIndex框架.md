@@ -1,4 +1,4 @@
-﻿# LlamaIndex框架
+# LlamaIndex框架
 
 > **LlamaIndex框架**：构建RAG应用的数据框架
 

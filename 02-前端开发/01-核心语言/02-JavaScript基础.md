@@ -1,4 +1,4 @@
-﻿# JavaScript基础
+# JavaScript基础
 
 > **JavaScript基础**：Web交互与动态功能开发核心语言
 

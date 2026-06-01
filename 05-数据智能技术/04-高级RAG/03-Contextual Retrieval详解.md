@@ -1,4 +1,4 @@
-﻿# Contextual Retrieval详解
+# Contextual Retrieval详解
 
 > **Contextual Retrieval详解**：上下文增强检索 — 解决分块语义丢失问题
 

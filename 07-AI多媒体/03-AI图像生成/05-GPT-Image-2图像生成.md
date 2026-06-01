@@ -1,4 +1,4 @@
-﻿# GPT-Image-2图像生成
+# GPT-Image-2图像生成
 
 > **GPT-Image-2图像生成**：OpenAI最新图像生成模型
 

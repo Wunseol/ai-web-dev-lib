@@ -1,4 +1,4 @@
-﻿# 案例：API集成测试
+# 案例：API集成测试
 
 > **Vitest 4.1 + Supertest 7.1 + Testcontainers 11.x + Express 5.x + PostgreSQL 18.x 实战**
 

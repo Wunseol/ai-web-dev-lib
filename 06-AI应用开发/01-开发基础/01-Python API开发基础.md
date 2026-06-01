@@ -1,4 +1,4 @@
-﻿# Python开发基础（API开发方向）
+# Python开发基础（API开发方向）
 
 > **Python开发基础**：AI应用开发必备编程语言
 

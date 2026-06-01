@@ -1,4 +1,4 @@
-﻿# Stable Video Diffusion
+# Stable Video Diffusion
 
 > **Stable Video Diffusion**：开源视频生成技术
 

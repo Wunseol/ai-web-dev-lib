@@ -1,4 +1,4 @@
-﻿# Selenium自动化（开源）
+# Selenium自动化（开源）
 
 > **Selenium**：经典浏览器自动化工具
 

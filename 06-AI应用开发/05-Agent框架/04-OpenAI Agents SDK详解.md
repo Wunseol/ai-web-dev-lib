@@ -1,4 +1,4 @@
-﻿# OpenAI Agents SDK详解
+# OpenAI Agents SDK详解
 
 > **OpenAI Agents SDK**：OpenAI官方Agent开发框架
 

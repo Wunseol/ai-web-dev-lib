@@ -1,4 +1,4 @@
-﻿# Fooocus详解（开源）
+# Fooocus详解（开源）
 
 > **Fooocus详解**：简化版Stable Diffusion界面
 

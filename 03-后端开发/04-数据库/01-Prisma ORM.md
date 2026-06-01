@@ -1,4 +1,4 @@
-﻿# Prisma ORM学习文档
+# Prisma ORM学习文档
 
 > **Prisma ORM**：下一代TypeScript数据库ORM
 

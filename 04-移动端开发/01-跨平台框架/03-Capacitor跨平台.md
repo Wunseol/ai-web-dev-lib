@@ -1,4 +1,4 @@
-﻿# Capacitor跨平台开发
+# Capacitor跨平台开发
 
 > **Capacitor跨平台**：Ionic团队跨平台原生运行时
 

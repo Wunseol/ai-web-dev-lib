@@ -1,4 +1,4 @@
-﻿# Prompt安全
+# Prompt安全
 
 > **Prompt安全**：防御Prompt注入攻击，保护AI应用安全。
 

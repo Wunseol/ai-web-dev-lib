@@ -1,4 +1,4 @@
-﻿# Testing Library
+# Testing Library
 
 > **以用户为中心的DOM测试工具**
 

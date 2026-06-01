@@ -1,4 +1,4 @@
-﻿# 案例：Vue管理后台
+# 案例：Vue管理后台
 
 > **Vue 3.5 + TypeScript 6.0 + Vite 8.0 + Pinia 3.0 + Element Plus 2.13 实战**
 

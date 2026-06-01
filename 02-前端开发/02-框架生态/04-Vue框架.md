@@ -1,4 +1,4 @@
-﻿# Vue框架
+# Vue框架
 
 > **Vue框架**：渐进式JavaScript前端框架
 

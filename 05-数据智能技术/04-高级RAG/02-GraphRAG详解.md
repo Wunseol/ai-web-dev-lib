@@ -1,4 +1,4 @@
-﻿# GraphRAG详解
+# GraphRAG详解
 
 > **GraphRAG详解**：微软知识图谱RAG技术
 

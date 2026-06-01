@@ -1,4 +1,4 @@
-﻿# TypeScript详解
+# TypeScript详解
 
 > **TypeScript详解**：JavaScript超集与静态类型系统
 
