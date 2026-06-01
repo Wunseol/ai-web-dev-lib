@@ -128,9 +128,10 @@ CI/CD概念 → GitHub Actions → GitLab CI → Jenkins → 流水线设计 →
 - [Jenkins](https://www.jenkins.io/)
 - [CI/CD最佳实践](https://www.atlassian.com/continuous-delivery)
 
+
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](./05-Ansible自动化.md) | [返回目录](../README.md)
 
 > 文档更新时间：2026-04-28
 > 维护者：镜星人工智能科技团队

@@ -321,5 +321,10 @@ def evaluate_relevance(input: str, output: str) -> str:
 5. 配置监控告警
 6. 探索评估功能
 
+
+---
+
+[← 上一篇](./03-LangSmith.md) | [返回目录](../README.md) | [下一篇 →](./05-OpenTelemetry.md)
+
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队

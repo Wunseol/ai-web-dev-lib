@@ -1,4 +1,4 @@
-﻿# Capacitor跨平台开发
+# Capacitor跨平台开发
 
 > **Capacitor跨平台**：Ionic团队跨平台原生运行时
 
@@ -884,8 +884,8 @@ npx cap sync
 | Capacitor版本 | 7.0 (2026年3月) |
 | Node.js要求 | >= 20.x |
 
+[← 上一篇](02-React Native开发.md) |  | [下一篇 →](04-Tauri桌面开发.md)
+
 > ⚠️ **提示**：本文档会随Capacitor版本更新而调整，请关注官方文档获取最新信息。
 
----
-
-[← 返回导航](../README.md)
+[← 上一篇](02-React Native开发.md) | [返回目录](../README.md) | [下一篇 →](04-Tauri桌面开发.md)

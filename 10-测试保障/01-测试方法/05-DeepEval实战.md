@@ -139,11 +139,10 @@ correctness_metric = GEval(
 | DeepEval官方文档 | https://docs.confident-ai.com/ | 完整文档 |
 | DeepEval GitHub | https://github.com/confident-ai/deepeval | 源码和示例 |
 
----
-
-[← 上一章：Promptfoo实战](./04-Promptfoo实战.md) | [下一章：RAGAS实战 →](./06-RAGAS实战.md)
 
 ---
+
+[← 上一篇](./04-Promptfoo实战.md) | [返回目录](../README.md) | [下一篇 →](./06-RAGAS实战.md)
 
 > 文档更新时间：2026-05-05
 > 维护者：镜星人工智能科技团队

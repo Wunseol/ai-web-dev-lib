@@ -417,5 +417,7 @@ git clone https://github.com/xxx/custom_node.git
 
 ---
 
+[← 上一篇](01-图片提示词详解.md) | [返回目录](../README.md) | [下一篇 →](03-Fooocus详解.md)
+
 > 文档更新时间：2026-05-04
 > 维护者：镜星人工智能科技团队

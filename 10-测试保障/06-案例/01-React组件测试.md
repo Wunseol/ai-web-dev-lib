@@ -1088,9 +1088,10 @@ moduleNameMapper: {
 | MSW | [mswjs.io/docs](https://mswjs.io/docs/) |
 | ts-jest | [kulshekhar.github.io/ts-jest](https://kulshekhar.github.io/ts-jest/) |
 
+
 ---
 
-[← 返回导航](../README.md)
+[返回目录](../README.md) | [下一篇 →](./02-API集成测试.md)
 
 > 文档更新时间：2026-04-30
 > 维护者：镜星人工智能科技团队

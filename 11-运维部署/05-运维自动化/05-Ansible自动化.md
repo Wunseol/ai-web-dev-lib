@@ -764,9 +764,10 @@ pipelining = True
 - [Ansible中文指南](https://ansible-tran.readthedocs.io/)
 - [Ansible最佳实践](https://docs.ansible.com/ansible/latest/user_guide/playbooks_best_practices.html)
 
+
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](./04-Terraform基础设施.md) | [返回目录](../README.md) | [下一篇 →](./06-CI-CD持续集成.md)
 
 > 文档更新时间：2026-04-29
 > 维护者：镜星人工智能科技团队

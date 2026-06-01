@@ -1,4 +1,4 @@
-﻿# FastAPI框架学习文档
+# FastAPI框架学习文档
 
 > **FastAPI框架**：Python现代高性能Web框架
 
@@ -144,9 +144,9 @@ app.add_middleware(
 
 ---
 
-[← 返回导航](../README.md)
-
 ---
+
+[返回目录](../README.md) | [下一篇 →](07-Django框架.md)
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*

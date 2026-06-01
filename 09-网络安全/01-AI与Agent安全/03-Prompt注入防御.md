@@ -351,7 +351,10 @@ garak --model_type openai --model_name gpt-4o-mini \
 
 > **详细学习请参考**: [Prompt安全](../01-AI安全/01-Prompt安全.md) · [Agent安全与MCP安全](./01-Agent安全与MCP安全.md) · [AI红队测试标准](../05-安全测试/01-AI红队测试标准.md)
 
-[← 返回导航](./README.md)
+
+---
+
+[← 上一篇](./02-输出安全.md) | [返回目录](../README.md) | [下一篇 →](./04-Agent安全与MCP安全.md)
 
 > 文档更新时间：2026-05-06
 > 维护者：镜星人工智能科技团队

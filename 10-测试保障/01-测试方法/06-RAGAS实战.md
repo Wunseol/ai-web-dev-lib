@@ -162,11 +162,10 @@ result = evaluate(dataset=dataset, metrics=[faithfulness, answer_relevancy])
 | RAGAS官方文档 | https://docs.ragas.io/ | 完整文档 |
 | RAGAS GitHub | https://github.com/explodinggradients/ragas | 源码和示例 |
 
----
-
-[← 上一章：DeepEval实战](./05-DeepEval实战.md) | [返回技术栈清单](../00-技术栈清单.md)
 
 ---
+
+[← 上一篇](./05-DeepEval实战.md) | [返回目录](../README.md)
 
 > 文档更新时间：2026-05-05
 > 维护者：镜星人工智能科技团队

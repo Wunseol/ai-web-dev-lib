@@ -1,4 +1,4 @@
-﻿# Biome代码工具
+# Biome代码工具
 
 > **Biome代码工具**：高性能代码格式化与检查工具
 
@@ -640,4 +640,4 @@ const data: any = getData();
 
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](03-pnpm包管理器.md) | [返回目录](../README.md) | [下一篇 →](05-Tailwind CSS.md)

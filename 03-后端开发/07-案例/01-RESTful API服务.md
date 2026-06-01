@@ -29,6 +29,7 @@
 >
 > ⚠️ **Prisma 7.x** 默认使用无 Rust 的 Prisma Client，包大小缩小约 90%，查询速度提升 3 倍。如需回退到 Rust 引擎，需在 schema 中配置 `previewFeatures = ["rustEngine"]`。
 >
+
 > ⚠️ **Zod 4.x** 从 3.x 升级有破坏性变更，导入方式从 `import { z } from "zod"` 变为 `import * as z from "zod"`，部分 API 签名也有调整。
 
 ---
@@ -1596,4 +1597,4 @@ npm install bcrypt
 
 ---
 
-[← 返回导航](../README.md)
+[返回目录](../README.md) | [下一篇 →](02-Python API服务.md)

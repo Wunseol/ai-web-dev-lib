@@ -385,5 +385,7 @@ docker-compose up -d
 
 ---
 
+[← 上一篇](03-Open WebUI使用.md) | [返回目录](../README.md) | [下一篇 →](05-Text-Generation-WebUI.md)
+
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队

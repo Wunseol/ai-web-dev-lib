@@ -364,15 +364,17 @@ https://{{mockId}}.mock.pstmn.io/{{path}}
 - [Postman API文档](https://www.postman.com/api-documentation-tool/)
 - [Postman社区](https://community.postman.com/)
 
----
-
-[← 返回导航](../README.md)
 
 ---
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
 *版本信息更新：参照Postman官网最新发布*
+
+
+---
+
+[← 上一篇](./03-MSW模拟服务.md) | [返回目录](../README.md)
 
 > 文档更新时间：2026-05-17
 > 维护者：镜星人工智能科技团队

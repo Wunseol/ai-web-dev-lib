@@ -57,11 +57,10 @@ streamlit run trulens_eval/dashboard.py
 - [TruLens官方文档](https://www.trulens.org/)
 - [TruLens GitHub](https://github.com/truera/trulens)
 
----
-
-[← 上一章：Agent评估框架](./02-Agent评估框架.md) | [下一章：评估指标体系 →](./04-评估指标体系.md)
 
 ---
+
+[← 上一篇](./02-Agent评估框架.md) | [返回目录](../README.md) | [下一篇 →](./04-评估指标体系.md)
 
 > 文档更新时间：2026-05-05
 > 维护者：镜星人工智能科技团队

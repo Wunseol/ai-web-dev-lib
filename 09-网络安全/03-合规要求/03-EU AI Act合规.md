@@ -83,9 +83,10 @@ EU AI Act（欧盟人工智能法案）是全球首部全面规范AI的法律，
 - [EU AI Act全文](https://artificialintelligenceact.eu/)
 - [欧盟委员会AI页面](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
 
+
 ---
 
-[上一章：合规工具对比](./10-合规工具对比.md) | [下一章：Agent安全与MCP安全](./13-Agent安全与MCP安全.md) | [返回技术栈清单](./00-技术栈清单.md)
+[← 上一篇](./02-行业合规要求.md) | [返回目录](../README.md)
 
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队

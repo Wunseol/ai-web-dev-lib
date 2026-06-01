@@ -185,7 +185,10 @@ GitHub Projects是内置的项目管理工具，支持看板、表格、路线�
 | Jira           | GitHub Integration     | 双向关联Issue |
 | Vercel/Netlify | GitHub App             | PR预览部署    |
 
+
 ---
+
+[← 上一篇](./04-GitHub Actions实战.md) | [返回目录](../README.md) | [下一篇 →](./06-GitHub仓库路径迁移.md)
 
 > 文档更新时间：2026-05-07
 > 维护者：镜星人工智能科技团队

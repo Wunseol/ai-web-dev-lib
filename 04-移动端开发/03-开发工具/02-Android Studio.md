@@ -1,4 +1,4 @@
-﻿# Android Studio
+# Android Studio
 
 > **Android Studio**：Google官方Android开发IDE
 
@@ -454,9 +454,9 @@ pluginManagement {
 
 ---
 
-[← 返回导航](../README.md)
-
 ---
+
+[← 上一篇](01-Xcode.md) | [返回目录](../README.md)
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*

@@ -7,8 +7,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/方向-13-blue" alt="方向">
-  <img src="https://img.shields.io/badge/文档-350+-green" alt="文档">
-  <img src="https://img.shields.io/badge/案例-26-orange" alt="案例">
+  <img src="https://img.shields.io/badge/文档-353-green" alt="文档">
+  <img src="https://img.shields.io/badge/案例-31-orange" alt="案例">
   <img src="https://img.shields.io/badge/版本-v5.0-purple" alt="版本">
   <img src="https://img.shields.io/badge/许可-闭源-red" alt="许可">
 </p>
@@ -17,7 +17,7 @@
 
 ## 简介
 
-AI科技树是一个面向AI初创公司的技术学习知识库，涵盖 **AI开发、AI应用、智能体、互联网开发** 等综合方向。项目按五层架构组织13个技术方向、350+篇文档和26个实战案例，提供从基础到商业应用的全链路学习路径。
+AI科技树是一个面向AI初创公司的技术学习知识库，涵盖 **AI开发、AI应用、智能体、互联网开发** 等综合方向。项目按五层架构组织13个技术方向、353篇文档和31个实战案例，提供从基础到商业应用的全链路学习路径。
 
 ## 🚀 快速开始
 
@@ -45,7 +45,7 @@ flowchart LR
 | **开发基础层** | 02-前端开发 | React、Vue、TypeScript | [技术栈清单](02-前端开发/00-技术栈清单.md) |
 | **开发基础层** | 03-后端开发 | FastAPI、Go、数据库 | [技术栈清单](03-后端开发/00-技术栈清单.md) |
 | **开发基础层** | 04-移动端开发 | Flutter、React Native | [技术栈清单](04-移动端开发/00-技术栈清单.md) |
-| **AI能力层** | 05-数据智能技术 | 数据工程、特征工程、ML | [技术栈清单](05-数据智能技术/00-技术栈清单.md) |
+| **AI能力层** | 05-数据智能 | 数据工程、特征工程、ML | [技术栈清单](05-数据智能/00-技术栈清单.md) |
 | **AI能力层** | 06-AI应用开发 | LangChain、RAG、Agent | [技术栈清单](06-AI应用开发/00-技术栈清单.md) |
 | **AI能力层** | 07-AI多媒体 | 计算机视觉、语音、视频 | [技术栈清单](07-AI多媒体/00-技术栈清单.md) |
 | **AI能力层** | 08-AI物联网 | 嵌入式AI、边缘计算、IoT | [技术栈清单](08-AI物联网/00-技术栈清单.md) |

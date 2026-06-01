@@ -596,9 +596,10 @@ resource "aws_instance" "web" {
 - [Terraform最佳实践](https://www.terraform-best-practices.com/)
 - [Terraform中文指南](https://lonegunmanb.github.io/introduction-terraform/)
 
+
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](./03-Ubuntu系统管理.md) | [返回目录](../README.md) | [下一篇 →](./05-Ansible自动化.md)
 
 > 文档更新时间：2026-04-29
 > 维护者：镜星人工智能科技团队

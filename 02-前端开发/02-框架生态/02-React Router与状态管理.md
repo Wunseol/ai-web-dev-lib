@@ -1,4 +1,4 @@
-﻿# React Router与状态管理学习文档
+# React Router与状态管理学习文档
 
 > **React Router与状态管理**：React路由管理与Zustand状态管理方案
 
@@ -310,6 +310,8 @@ const useCartStore = create(
 | React Router官网 | https://reactrouter.com/ |
 | Zustand GitHub | https://github.com/pmndrs/zustand |
 | Zustand文档 | https://zustand-demo.pmnd.rs/ |
+
+AI应用开发中React集成详见 [06-AI应用开发技术栈](../../06-AI应用开发/00-技术栈清单.md)
 
 ---
 

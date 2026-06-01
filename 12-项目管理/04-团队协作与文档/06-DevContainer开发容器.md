@@ -470,11 +470,13 @@ docker logs <container_id>
 | 官方模板 | https://github.com/devcontainers/templates |
 | 示例仓库 | https://github.com/devcontainers/template-starter |
 
----
-
-[← 返回导航](../README.md)
 
 ---
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
+
+---
+
+[← 上一篇](./05-AI项目沟通机制.md) | [返回目录](../README.md)
+

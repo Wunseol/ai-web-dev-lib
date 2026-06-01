@@ -329,5 +329,8 @@ response = requests.post(url, json=data)
 ---
 
 > ⚠️ Fooocus维护活跃度下降，建议关注ComfyUI作为替代方案
+
+[← 上一篇](02-ComfyUI详解.md) | [返回目录](../README.md) | [下一篇 →](04-GPT-4o图像生成详解.md)
+
 > 文档更新时间：2026-05-04
 > 维护者：镜星人工智能科技团队

@@ -1,4 +1,4 @@
-﻿# Next.js框架
+# Next.js框架
 
 > **Next.js框架**：React全栈框架与服务端渲染
 
@@ -778,4 +778,4 @@ next build --webpack
 
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](02-React Router与状态管理.md) | [返回目录](../README.md) | [下一篇 →](04-Vue框架.md)

@@ -1,4 +1,4 @@
-﻿# Tailwind CSS
+# Tailwind CSS
 
 > **Tailwind CSS**：原子化CSS框架
 
@@ -1116,8 +1116,8 @@ npx @tailwindcss/upgrade
 | v2.x | 2020-2021 | 暗黑模式、JIT 预览 |
 | v1.x | 2019 | 首个稳定版本 |
 
+[← 上一篇](04-Biome代码工具.md) | 
+
 > ⚠️ **注意**：版本信息可能随时间变化，请以官方文档为准。
 
----
-
-[← 返回导航](../README.md)
+[← 上一篇](04-Biome代码工具.md) | [返回目录](../README.md)

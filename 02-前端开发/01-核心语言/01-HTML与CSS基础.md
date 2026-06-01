@@ -1,8 +1,9 @@
-﻿# HTML与CSS基础
+# HTML与CSS基础
 
 > **HTML与CSS基础**：Web页面结构与样式开发基础
 
 > **文档版本**：v2.0
+
 > **更新时间**：2026-04-28
 > **官方文档**：[MDN Web Docs](https://developer.mozilla.org/zh-CN/)
 
@@ -1384,4 +1385,4 @@ HTML基础语法 → HTML语义化标签 → CSS基础选择器 → CSS盒模型
 
 ---
 
-[← 返回导航](../README.md)
+[返回目录](../README.md) | [下一篇 →](02-JavaScript基础.md)

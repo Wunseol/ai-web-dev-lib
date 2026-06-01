@@ -1,4 +1,4 @@
-﻿# UniApp跨平台开发
+# UniApp跨平台开发
 
 > **UniApp跨平台开发**：一套代码多端覆盖的跨平台框架
 
@@ -483,4 +483,4 @@ uni.getSystemInfo({
 
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](01-小程序开发.md) | [返回目录](../README.md)

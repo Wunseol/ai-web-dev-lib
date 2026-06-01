@@ -317,15 +317,17 @@ Cookie: session=modified_session
 - [Web安全学院](https://portswigger.net/web-security)
 - [Burp Suite教程](https://portswigger.net/burp/tutorials)
 
----
-
-[← 返回导航](../README.md)
 
 ---
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
 *版本信息更新：参照Burp Suite官网最新发布*
+
+
+---
+
+[← 上一篇](./05-数据脱敏实战.md) | [返回目录](../README.md)
 
 > 文档更新时间：2026-05-17
 > 维护者：镜星人工智能科技团队

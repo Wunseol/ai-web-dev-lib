@@ -1,8 +1,9 @@
-﻿# JavaScript基础
+# JavaScript基础
 
 > **JavaScript基础**：Web交互与动态功能开发核心语言
 
 > **文档版本**：v2.0
+
 > **更新时间**：2026-04-28
 > **官方文档**：[MDN JavaScript](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript)
 
@@ -1844,4 +1845,4 @@ window.addEventListener('unhandledrejection', (event) => {
 
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](01-HTML与CSS基础.md) | [返回目录](../README.md) | [下一篇 →](03-TypeScript详解.md)

@@ -369,9 +369,10 @@ podman run -d -v mydata:/data nginx
 - [Red Hat Podman指南](https://developers.redhat.com/blog/2019/02/21/podman-and-buildah-for-docker-users)
 - [Podman中文网](https://podman.org.cn/)
 
+
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](./04-故障排查手册.md) | [返回目录](../README.md)
 
 > 文档更新时间：2026-04-29
 > 维护者：镜星人工智能科技团队

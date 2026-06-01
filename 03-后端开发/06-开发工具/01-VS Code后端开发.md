@@ -1,4 +1,4 @@
-﻿# VS Code后端开发
+# VS Code后端开发
 
 > **VS Code后端开发**：多语言后端开发编辑器配置
 
@@ -391,9 +391,9 @@ code --install-extension ms-azuretools.vscode-docker
 
 ---
 
-[← 返回导航](../README.md)
-
 ---
+
+[返回目录](../README.md) | [下一篇 →](02-IntelliJ IDEA.md)
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*

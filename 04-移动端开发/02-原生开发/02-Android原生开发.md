@@ -1,4 +1,4 @@
-﻿# Android原生开发
+# Android原生开发
 
 > **Android原生开发**：Kotlin与Jetpack Compose开发
 
@@ -1703,8 +1703,8 @@ Kotlin语言 → Jetpack Compose → 传统UI → 数据持久化 → 网络请�
 
 ---
 
+[← 上一篇](01-iOS原生开发.md) | [返回目录](../README.md) | [下一篇 →](03-鸿蒙开发.md)
+
 **文档维护者**：互联网开发科技树项目组  
 **最后更新**：2026-04-29  
 **反馈渠道**：项目Issue
-
-[← 返回导航](../README.md)

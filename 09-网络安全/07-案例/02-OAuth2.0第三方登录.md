@@ -1115,9 +1115,10 @@ curl -v http://localhost:3000/auth/github
 4. **state参数** 是OAuth流程中防CSRF的核心机制，不可省略
 5. **密钥管理** 是安全底线，Client Secret和Session Secret必须通过环境变量注入
 
+
 ---
 
-[← 返回导航](../README.md)
+[← 上一篇](./01-JWT认证系统安全实践.md) | [返回目录](../README.md) | [下一篇 →](./03-网络安全实战案例.md)
 
 > 文档更新时间：2026-04-30
 > 维护者：镜星人工智能科技团队

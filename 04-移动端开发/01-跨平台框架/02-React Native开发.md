@@ -1,4 +1,4 @@
-﻿# React Native开发
+# React Native开发
 
 > **React Native开发**：Facebook跨平台原生应用框架
 
@@ -1863,8 +1863,8 @@ cd ..
 
 ---
 
+[← 上一篇](01-Flutter跨平台开发.md) | [返回目录](../README.md) | [下一篇 →](03-Capacitor跨平台.md)
+
 **文档维护者**：互联网开发科技树项目组
 **最后更新**：2026-04-29
 **参考文档**：[React Native官方文档](https://reactnative.dev/)、[React Navigation官方文档](https://reactnavigation.org/)
-
-[← 返回导航](../README.md)

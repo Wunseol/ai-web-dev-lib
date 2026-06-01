@@ -346,14 +346,16 @@ XSS防护 → CSRF防护 → SQL注入防护 → 文件上传安全 → 安全�
 - [Web安全学习](https://web.dev/learn/)
 - [PortSwigger Web Security](https://portswigger.net/web-security)
 
----
-
-[← 返回导航](../README.md)
 
 ---
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
+
+
+---
+
+[返回目录](../README.md) | [下一篇 →](./02-API安全.md)
 
 > 文档更新时间：2026-04-29
 > 维护者：镜星人工智能科技团队

@@ -1,4 +1,4 @@
-﻿# Xcode
+# Xcode
 
 > **Xcode**：Apple官方iOS与macOS开发IDE
 
@@ -408,9 +408,9 @@ os_log("Info message", log: .default, type: .info)
 
 ---
 
-[← 返回导航](../README.md)
-
 ---
+
+[返回目录](../README.md) | [下一篇 →](02-Android Studio.md)
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*

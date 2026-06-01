@@ -574,14 +574,16 @@ DOM查询方法 → 用户交互测试 → 异步测试 → 最佳实践
 - [User Event文档](https://testing-library.com/docs/user-event/intro/)
 - [常见错误指南](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library)
 
----
-
-[← 返回导航](../README.md)
 
 ---
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
+
+
+---
+
+[返回目录](../README.md) | [下一篇 →](./02-Storybook组件开发.md)
 
 > 文档更新时间：2026-04-29
 > 维护者：镜星人工智能科技团队

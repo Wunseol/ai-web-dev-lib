@@ -347,5 +347,8 @@ results = await batch_generate(prompts)
 ---
 
 > ⚠️ GPT-Image-2为新发布模型，API参数与功能可能随版本更新变化
+
+[← 上一篇](04-GPT-4o图像生成详解.md) | [返回目录](../README.md) | [下一篇 →](06-LiblibAI平台.md)
+
 > 文档更新时间：2026-05-04
 > 维护者：镜星人工智能科技团队

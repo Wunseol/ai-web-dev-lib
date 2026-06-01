@@ -1,4 +1,4 @@
-﻿# VS Code编辑器
+# VS Code编辑器
 
 > **VS Code编辑器**：微软开源代码编辑器
 
@@ -429,9 +429,9 @@ code --install-extension esbenp.prettier-vscode
 
 ---
 
-[← 返回导航](../README.md)
-
 ---
+
+[← 上一篇](01-Chrome DevTools.md) | [返回目录](../README.md) | [下一篇 →](03-WebStorm IDE.md)
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*

@@ -127,14 +127,16 @@ export const handlers = [
 | Supertest | https://github.com/visionmedia/supertest |
 | Newman | https://github.com/postmanlabs/newman |
 
----
-
-[← 返回导航](../README.md)
 
 ---
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*
+
+
+---
+
+[← 上一篇](./03-E2E测试.md) | [返回目录](../README.md) | [下一篇 →](./05-移动端测试.md)
 
 > 文档更新时间：2026-04-29
 > 维护者：镜星人工智能科技团队

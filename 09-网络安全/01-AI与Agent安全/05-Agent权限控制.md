@@ -422,7 +422,10 @@ class PermissionAuditor:
 
 > **详细学习请参考**: [Agent安全与MCP安全](./01-Agent安全与MCP安全.md) · [Prompt注入防御](./02-Prompt注入防御.md) · [安全护栏工具](../06-安全工具/01-安全护栏工具.md)
 
-[← 返回导航](./README.md)
+
+---
+
+[← 上一篇](./04-Agent安全与MCP安全.md) | [返回目录](../README.md)
 
 > 文档更新时间：2026-05-06
 > 维护者：镜星人工智能科技团队

@@ -158,11 +158,10 @@ promptfoo eval -c promptfooconfig.yaml --baseline previous_results.json
 | Promptfoo GitHub | https://github.com/promptfoo/promptfoo | 源码和示例 |
 | 示例配置 | https://github.com/promptfoo/promptfoo/tree/main/examples | 各种示例 |
 
----
-
-[← 上一章：RAG效果评估](./03-RAG效果评估.md) | [下一章：DeepEval实战 →](./05-DeepEval实战.md)
 
 ---
+
+[← 上一篇](./03-RAG效果评估.md) | [返回目录](../README.md) | [下一篇 →](./05-DeepEval实战.md)
 
 > 文档更新时间：2026-05-05
 > 维护者：镜星人工智能科技团队

@@ -130,9 +130,10 @@ def filter_output(output: str) -> str:
 - [MCP安全规范](https://modelcontextprotocol.io/specification/basic/security)
 - [NIST AI RMF](https://www.nist.gov/artificial-intelligence)
 
+
 ---
 
-[上一章：EU AI Act合规](../03-合规要求/03-EU AI Act合规.md) | [下一章：Prompt注入防御](./02-Prompt注入防御.md) | [返回技术栈清单](./00-技术栈清单.md)
+[← 上一篇](./03-Prompt注入防御.md) | [返回目录](../README.md) | [下一篇 →](./05-Agent权限控制.md)
 
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队

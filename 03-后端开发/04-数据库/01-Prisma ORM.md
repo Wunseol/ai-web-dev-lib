@@ -1,4 +1,4 @@
-﻿# Prisma ORM学习文档
+# Prisma ORM学习文档
 
 > **Prisma ORM**：下一代TypeScript数据库ORM
 
@@ -287,6 +287,7 @@ npx prisma studio
 | Prisma官网 | https://www.prisma.io/ |
 | Prisma文档 | https://www.prisma.io/docs |
 | Prisma示例 | https://github.com/prisma/prisma-examples |
+| 数据库设计与优化 | [05-数据智能方向](../../05-数据智能/06-关系型数据库/01-数据库设计.md) |
 
 ---
 

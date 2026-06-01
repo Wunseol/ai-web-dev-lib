@@ -1,4 +1,4 @@
-﻿# Chrome DevTools
+# Chrome DevTools
 
 > **Chrome DevTools**：浏览器内置开发者调试工具
 
@@ -412,9 +412,9 @@ function calculate(a, b) {
 
 ---
 
-[← 返回导航](../README.md)
-
 ---
+
+[返回目录](../README.md) | [下一篇 →](02-VS Code编辑器.md)
 
 *文档更新时间：2026-04-29*
 *维护者：技术团队*

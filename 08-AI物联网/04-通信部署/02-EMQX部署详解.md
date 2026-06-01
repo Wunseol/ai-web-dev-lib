@@ -336,7 +336,7 @@ print(response.json())
 
 ---
 
-[← 返回导航](./README.md)
+[← 上一篇](01-Mosquitto部署.md) | [返回目录](../README.md)
 
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队

@@ -141,5 +141,10 @@ A: 使用Prometheus、Grafana监控关键指标。
 - FastAPI：https://fastapi.tiangolo.com
 - Prometheus：https://prometheus.io/docs
 
+
+---
+
+[← 上一篇](./03-GPU资源管理.md) | [返回目录](../README.md) | [下一篇 →](./05-性能调优实战.md)
+
 > 文档更新时间：2026-05-17
 > 维护者：镜星人工智能科技团队

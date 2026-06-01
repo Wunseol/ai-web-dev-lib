@@ -363,5 +363,7 @@ Cursor Rules是Cursor提供的项目级AI行为定制功能，通过`.cursorrule
 
 ---
 
+[← 上一篇](04-Kimi Dev详解.md) | [返回目录](../README.md) | [下一篇 →](06-Windsurf详解.md)
+
 > 文档更新时间：2026-05-03
 > 维护者：镜星人工智能科技团队

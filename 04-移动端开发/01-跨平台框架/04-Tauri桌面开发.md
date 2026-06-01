@@ -1,4 +1,4 @@
-﻿# Tauri桌面开发
+# Tauri桌面开发
 
 > **Tauri桌面开发**：Rust驱动的桌面应用框架
 
@@ -966,8 +966,8 @@ npm run tauri icon /path/to/icon.png
 | Tauri版本 | 2.5 (2026年4月) |
 | Rust要求 | >= 1.70 |
 
+[← 上一篇](03-Capacitor跨平台.md) | 
+
 > ⚠️ **提示**：本文档会随Tauri版本更新而调整，请关注官方文档获取最新信息。
 
----
-
-[← 返回导航](../README.md)
+[← 上一篇](03-Capacitor跨平台.md) | [返回目录](../README.md)

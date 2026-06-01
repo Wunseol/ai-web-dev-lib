@@ -1,4 +1,4 @@
-﻿# Vue框架
+# Vue框架
 
 > **Vue框架**：渐进式JavaScript前端框架
 
@@ -1642,6 +1642,8 @@ app.config.productionTip = false
 
 ## 九、版本更新说明
 
+[← 上一篇](03-Next.js框架.md) |  | [下一篇 →](05-Nuxt.js框架.md)
+
 > ⚠️ 以下内容可能随时间变化，请以官方文档为准。
 
 | 版本 | 发布时间 | 主要更新 |
@@ -1658,6 +1660,4 @@ app.config.productionTip = false
 | Vuex | 不再推荐 | 使用 Pinia |
 | Options API | 仍支持 | 推荐使用 Composition API |
 
----
-
-[← 返回导航](../README.md)
+[← 上一篇](03-Next.js框架.md) | [返回目录](../README.md) | [下一篇 →](05-Nuxt.js框架.md)

@@ -680,5 +680,8 @@ response = requests.post(url, headers=headers, json=data)
 > ⚠️ SD WebUI版本与插件更新频繁，模型格式和API接口可能变化，请以官方最新文档为准
 > ⚠️ FLUX为较新架构，生态和工具链仍在快速发展中
 > ⚠️ Stability AI API版本和端点可能随更新变化
+
+[← 上一篇](06-LiblibAI平台.md) | [返回目录](../README.md)
+
 > 文档更新时间：2026-05-05
 > 维护者：镜星人工智能科技团队

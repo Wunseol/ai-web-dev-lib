@@ -1,4 +1,4 @@
-﻿# Flutter跨平台开发
+# Flutter跨平台开发
 
 > **Flutter跨平台开发**：Google跨平台UI框架
 
@@ -2060,8 +2060,8 @@ flutter build apk
 | Dart版本 | 3.11.5 |
 | 渲染引擎 | Impeller (Flutter 3.41+) |
 
+ | [下一篇 →](02-React Native开发.md)
+
 > ⚠️ **提示**：本文档会随Flutter版本更新而调整，请关注官方文档获取最新信息。
 
----
-
-[← 返回导航](../README.md)
+[返回目录](../README.md) | [下一篇 →](02-React Native开发.md)

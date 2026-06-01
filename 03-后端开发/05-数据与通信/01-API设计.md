@@ -1,4 +1,4 @@
-﻿# API设计
+# API设计
 
 > **API设计**：RESTful与GraphQL接口设计
 
@@ -1490,8 +1490,8 @@ RESTful基础 → 接口设计规范 → 接口文档 → 接口安全 → Graph
 | 维护者 | 互联网开发科技树项目组 |
 | 参考文档 | [OpenAPI 3.1.0规范](https://swagger.io/specification/) |
 
+ | [下一篇 →](02-消息队列.md)
+
 > ⚠️ **版本提示**：OpenAPI当前最新版本为3.1.0，GraphQL规范持续更新，请以官方文档为准。
 
----
-
-[← 返回导航](../README.md)
+[返回目录](../README.md) | [下一篇 →](02-消息队列.md)
