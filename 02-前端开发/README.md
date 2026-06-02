@@ -30,6 +30,7 @@
 | 1 | HTML与CSS基础 | 必学 | [查看](./01-核心语言/01-HTML与CSS基础.md) |
 | 2 | JavaScript基础 | 必学 | [查看](./01-核心语言/02-JavaScript基础.md) |
 | 3 | TypeScript详解 | 必学 | [查看](./01-核心语言/03-TypeScript详解.md) |
+| 4 | WebAssembly详解 | 选学 | [查看](./01-核心语言/04-WebAssembly详解.md) |
 
 ### 02-框架生态
 
@@ -52,6 +53,8 @@
 | 3 | pnpm包管理器 | 选学 | [查看](./03-工程化工具/03-pnpm包管理器.md) |
 | 4 | Biome代码工具 | 选学 | [查看](./03-工程化工具/04-Biome代码工具.md) |
 | 5 | Tailwind CSS | 必学 | [查看](./03-工程化工具/05-Tailwind CSS.md) |
+| 6 | Rspack与Rsbuild | 选学 | [查看](./03-工程化工具/06-Rspack与Rsbuild.md) |
+| 7 | shadcn-ui组件库 | 选学 | [查看](./03-工程化工具/07-shadcn-ui组件库.md) |
 
 ### 04-跨端开发
 

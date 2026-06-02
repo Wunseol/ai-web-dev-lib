@@ -31,6 +31,8 @@
 | 2 | React Native开发 | [查看](./01-跨平台框架/02-React Native开发.md) |
 | 3 | Capacitor跨平台 | [查看](./01-跨平台框架/03-Capacitor跨平台.md) |
 | 4 | Tauri桌面开发 | [查看](./01-跨平台框架/04-Tauri桌面开发.md) |
+| 5 | Expo开发平台 | [查看](./01-跨平台框架/05-Expo开发平台.md) |
+| 6 | Kotlin Multiplatform | [查看](./01-跨平台框架/06-Kotlin%20Multiplatform.md) |
 
 ### 02-原生开发
 

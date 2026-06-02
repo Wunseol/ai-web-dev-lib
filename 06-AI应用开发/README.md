@@ -64,6 +64,9 @@
 | 6 | AutoGen详解（开源） | [查看](./04-Agent框架/06-AutoGen详解.md) |
 | 7 | CrewAI详解（开源） | [查看](./04-Agent框架/07-CrewAI详解.md) |
 | 8 | Semantic Kernel详解（开源） | [查看](./04-Agent框架/08-Semantic Kernel详解.md) |
+| 9 | Pydantic AI框架 | [查看](./04-Agent框架/09-Pydantic%20AI框架.md) |
+| 10 | DSPy编程框架 | [查看](./04-Agent框架/10-DSPy编程框架.md) |
+| 11 | Agno框架 | [查看](./04-Agent框架/11-Agno框架.md) |
 
 ### 05-协议与工具
 
