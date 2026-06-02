@@ -1,4 +1,4 @@
-﻿# 运维部署方向
+# 运维部署方向
 > **AI应用运维与部署技术**
 > 架构层级：保障层
 
@@ -72,6 +72,8 @@
 | 4 | Terraform基础设施 | [查看](./05-运维自动化/04-Terraform基础设施.md) |
 | 5 | Ansible自动化 | [查看](./05-运维自动化/05-Ansible自动化.md) |
 | 6 | CICD持续集成 | [查看](./05-运维自动化/06-CICD持续集成.md) |
+| 7 | ArgoCD持续交付 | 选学 | [查看](./05-运维自动化/07-ArgoCD持续交付.md) |
+| 8 | OpenTofu基础设施 | 选学 | [查看](./05-运维自动化/08-OpenTofu基础设施.md) |
 
 ### 06-云服务
 
@@ -80,6 +82,8 @@
 | 1 | 云服务部署 | [查看](./06-云服务/01-云服务部署.md) |
 
 | 3 | Modal Serverless GPU | [查看](./06-云服务/03-Modal%20Serverless%20GPU.md) |
+| 4 | Cloudflare Workers边缘计算 | 选学 | [查看](./06-云服务/04-Cloudflare%20Workers边缘计算.md) |
+| 5 | Vercel与Netlify部署平台 | 选学 | [查看](./06-云服务/05-Vercel与Netlify部署平台.md) |
 
 ## 四、实战案例
 

@@ -32,6 +32,8 @@
 | 3 | Go语言开发 | [查看](./01-运行时与语言/03-Go语言开发.md) |
 | 4 | Java后端开发 | [查看](./01-运行时与语言/04-Java后端开发.md) |
 | 5 | Bun运行时 | [查看](./01-运行时与语言/05-Bun运行时.md) |
+| 6 | Rust后端开发 | [查看](./01-运行时与语言/06-Rust后端开发.md) |
+| 7 | .NET与C#开发 | [查看](./01-运行时与语言/07-DotNET与CSharp开发.md) |
 
 ### 02-Node.js框架
 
@@ -65,6 +67,10 @@
 | 3 | Nginx | [查看](./05-数据与通信/03-Nginx.md) |
 | 4 | gRPC与Protobuf | [查看](./05-数据与通信/04-gRPC与Protobuf.md) |
 | 5 | Celery任务队列 | [查看](./05-数据与通信/05-Celery任务队列.md) |
+| 6 | GraphQL与Apollo | [查看](./05-数据与通信/06-GraphQL与Apollo.md) |
+| 7 | WebSocket实时通信 | [查看](./05-数据与通信/07-WebSocket实时通信.md) |
+| 8 | Nacos与Consul服务发现 | [查看](./05-数据与通信/08-Nacos与Consul服务发现.md) |
+| 9 | Swagger与OpenAPI规范 | [查看](./05-数据与通信/09-Swagger与OpenAPI规范.md) |
 
 ### 06-开发工具
 

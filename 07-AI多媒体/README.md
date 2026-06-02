@@ -29,6 +29,9 @@
 | 1 | 语音服务集成 | [查看](./01-AI语音生成/01-语音服务集成.md) |
 | 2 | FunASR语音识别（开源） | [查看](./01-AI语音生成/02-FunASR语音识别.md) |
 | 3 | indextts2语音合成（开源） | [查看](./01-AI语音生成/03-indextts2语音合成.md) |
+| 4 | ElevenLabs语音合成 | [查看](./01-AI语音生成/04-ElevenLabs语音合成.md) |
+| 5 | Whisper语音识别 | 选学 | [查看](./01-AI语音生成/05-Whisper语音识别.md) |
+
 ### 02-AI音乐生成
 
 | 序号 | 文档名称 | 链接 |
@@ -52,6 +55,9 @@
 | 5 | GPT-Image-2图像生成 | [查看](./03-AI图像生成/05-GPT-Image-2图像生成.md) |
 | 6 | LiblibAI平台 | [查看](./03-AI图像生成/06-LiblibAI平台.md) |
 | 7 | Stable Diffusion WebUI详解 | [查看](./03-AI图像生成/07-Stable Diffusion WebUI详解.md) |
+| 8 | FLUX图像生成 | [查看](./03-AI图像生成/08-FLUX图像生成.md) |
+| 9 | Midjourney详解 | [查看](./03-AI图像生成/09-Midjourney详解.md) |
+| 10 | Adobe Firefly图像生成 | 选学 | [查看](./03-AI图像生成/10-Adobe%20Firefly图像生成.md) |
 ### 04-AI视频生成
 
 | 序号 | 文档名称 | 链接 |
@@ -77,6 +83,7 @@
 | 3 | 数字人提示词详解 | [查看](./06-AI设计与数字人/03-数字人提示词详解.md) |
 | 4 | SadTalker数字人渲染（开源） | [查看](./06-AI设计与数字人/04-SadTalker数字人渲染.md) |
 | 5 | HeyGen数字人 | [查看](./06-AI设计与数字人/05-HeyGen数字人.md) |
+| 6 | D-ID数字人平台 | 选学 | [查看](./06-AI设计与数字人/06-D-ID数字人平台.md) |
 
 ## 四、实战案例
 
